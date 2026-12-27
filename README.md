@@ -22,4 +22,6 @@ The site is plain HTML and CSS, published with GitHub Pages. There is nothing to
 - `projects/`: one page for each case study
 - `assets/`: styles, font and icon
 
-I built the site with help from Claude, an AI assistant. The font is [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), used under the SIL Open Font License.
+I built the site with help from Claude, an AI assistant. The font is [Bricolage Grotesque](https://github.com/ateliertriay/bricolage), used under the SIL Open Font License.
+
+The charts on the home page are illustrations, not project results.
