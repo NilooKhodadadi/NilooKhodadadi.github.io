@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("bricolage-grotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Change the site's colours here. */
+:root {
+  --navy: #12294d;
+  --ink: #0f2140;
+  --muted: #4a5871;
+  --link: #1b4f9c;
+  --yellow: #ffc65c;
+  --green: #1f5c4d;
+  --brick: #b9482f;
+  --line: #d5dae3;
+  --band-space: clamp(3rem, 7vw, 5.5rem);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 400 1.125rem/1.55 "Bricolage Grotesque", system-ui, sans-serif;
+  letter-spacing: 0.004em;
+}
+
+h1, h2, h3, p, ul, ol { margin: 0; }
+h1, h2, h3 { font-weight: 720; text-wrap: balance; }
+p, li { text-wrap: pretty; }
+h2 { font-size: 2rem; line-height: 1.1; letter-spacing: -0.02em; }
+svg { display: block; width: 100%; height: auto; }
+
+a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.wrap { max-width: 76rem; margin: 0 auto; padding-inline: 1.75rem; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; padding: 0.5rem 1rem; background: #fff; color: var(--ink); }
+
+/* Background colours */
+.navy { background: var(--navy); color: #fff; }
+.yellow { background: var(--yellow); }
+.green { background: var(--green); color: #fff; }
+.brick { background: var(--brick); color: #fff; }
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  padding-block: 1.25rem;
+}
+.site-header a { display: inline-block; padding: 0.3rem 0; text-decoration: none; }
+.site-header a:hover { text-decoration: underline; }
+.site-header .name { font-weight: 700; }
+.site-header nav { display: flex; gap: 1.5rem; }
+
+/* Home page introduction */
+.hero { padding-block: clamp(3rem, 8vw, 6rem) 2.5rem; }
+.hero h1 {
+  max-width: 11ch;
+  font-size: clamp(2.9rem, 9.2vw, 7.4rem);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+.hero p { max-width: 44ch; margin-top: 2rem; font-size: 1.3rem; line-height: 1.45; }
+
+.project-index {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 1.5rem;
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding: 0;
+  list-style: none;
+}
+.project-index a { display: block; padding: 0.9rem 0; border-top: 2px solid; text-decoration: none; }
+.project-index a:hover strong { text-decoration: underline; }
+.project-index strong { display: block; font-size: 1.35rem; font-weight: 680; line-height: 1.2; letter-spacing: -0.015em; }
+.project-index span { color: #ccd6e6; }
+
+/* One coloured band for each project */
+.band .wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem 5rem;
+  align-items: center;
+  padding-block: var(--band-space);
+}
+.band h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.04; letter-spacing: -0.025em; }
+.band p { max-width: 44ch; margin-top: 1.1rem; }
+.status, .band .status { margin: 0 0 0.75rem; font-weight: 650; }
+.band .more { font-weight: 700; }
+@media (min-width: 50.01rem) { .band.flip .text { order: 2; } }
+
+/* About and contact */
+.closing { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 5rem; padding-block: var(--band-space); }
+.closing p { max-width: 46ch; margin-top: 1rem; }
+.closing ul { margin-top: 0.75rem; padding: 0; list-style: none; }
+.closing li a { display: inline-block; padding: 0.2rem 0; color: var(--link); font-size: 1.6rem; font-weight: 650; letter-spacing: -0.015em; }
+
+.site-footer { padding-block: 1.75rem 2.25rem; color: var(--muted); font-size: 0.95rem; }
+
+/* Project pages */
+.case-head { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.case-head h1 { max-width: 14ch; font-size: clamp(2.5rem, 6.5vw, 5rem); line-height: 1; letter-spacing: -0.03em; }
+.case-head p:last-child { max-width: 46ch; margin-top: 1.25rem; font-size: 1.25rem; }
+
+.case-section {
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 0.75rem 3rem;
+  padding-block: 2.75rem;
+}
+.case-section + .case-section { border-top: 1px solid var(--line); }
+.case-section h2 { font-size: 1.5rem; }
+.case-section p, .case-section li { max-width: 60ch; }
+.case-section p + p { margin-top: 1rem; }
+.case-section ol, .case-section ul { padding-left: 1.3rem; }
+.case-section li + li { margin-top: 0.45rem; }
+.case-section figure { margin: 0; }
+.case-section figure + figure { margin-top: 2rem; }
+.case-section img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.case-section figcaption { margin-top: 0.6rem; color: var(--muted); }
+
+.next { padding-block: 2.75rem; }
+.next a { font-size: clamp(1.6rem, 3.4vw, 2.5rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+
+@media (max-width: 50rem) {
+  .project-index, .band .wrap, .closing, .case-section { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
