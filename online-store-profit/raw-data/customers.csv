@@ -1,0 +1,4226 @@
+customer_id,region,customer_type
+C0001,East,Consumer
+C0002,East,Consumer
+C0003,North,Consumer
+C0004,West,Consumer
+C0005,South,Consumer
+C0006,West,Consumer
+C0007,South,Small Business
+C0008,South,Consumer
+C0009,South,Consumer
+C0010,South,Small Business
+C0011,South,Small Business
+C0012,West,Consumer
+C0013,North,Consumer
+C0014,West,Consumer
+C0015,North,Consumer
+C0016,East,Consumer
+C0017,South,Consumer
+C0018,north,Consumer
+C0019,South,Consumer
+C0020,North,Consumer
+C0021,North,Consumer
+C0022,North,Consumer
+C0023,North,Consumer
+C0024,South,Consumer
+C0025,West,Consumer
+C0026,South,Small Business
+C0027,South,Consumer
+C0028,North,Consumer
+C0029,South,Consumer
+C0030,East,Consumer
+C0031,North,Consumer
+C0032,South,Consumer
+C0033,East,Consumer
+C0034,East,Consumer
+C0035,North,Consumer
+C0036,East,Small Business
+C0037,East,Consumer
+C0038,East,Consumer
+C0039,West,Consumer
+C0040,East,Small Business
+C0041,EAST,Consumer
+C0042,North,Consumer
+C0043,East,Consumer
+C0044,North,Consumer
+C0045,South,Consumer
+C0046,South,Consumer
+C0047,North,Consumer
+C0048,East,Small Business
+C0049,West,Consumer
+C0050,South,Consumer
+C0051,East,Consumer
+C0052,West,Consumer
+C0053,West,Consumer
+C0054,South,Small Business
+C0055,East,Small Business
+C0056,South,Consumer
+C0057,South,Consumer
+C0058,North,Consumer
+C0059,South,Consumer
+C0060,South,Consumer
+C0061,South,Small Business
+C0062,East,Consumer
+C0063,West,Consumer
+C0064,East,Consumer
+C0065,South,Consumer
+C0066,South,Consumer
+C0067,South,Consumer
+C0068,East,Consumer
+C0069,North,Consumer
+C0070,South,Consumer
+C0071,North,Consumer
+C0072,West,Consumer
+C0073,North,Consumer
+C0074,North,Small Business
+C0075,North,Consumer
+C0076,West,Consumer
+C0077,South,Consumer
+C0078,North,Small Business
+C0079,East,Consumer
+C0080,South,Consumer
+C0081,East,Consumer
+C0082,East,Consumer
+C0083,South,Consumer
+C0084,West,Consumer
+C0085,South,Consumer
+C0086,North,Small Business
+C0087,West,Consumer
+C0088,North,Consumer
+C0089,East,Consumer
+C0090,South,Consumer
+C0091,East,Consumer
+C0092,South,Consumer
+C0093,East,Consumer
+C0094,South,Consumer
+C0095,North,Small Business
+C0096,South,Consumer
+C0097,South,Consumer
+C0098,South,Consumer
+C0099,north,Consumer
+C0100,West,Consumer
+C0101,South,Small Business
+C0102,East,Consumer
+C0103,South,Consumer
+C0104,South,Consumer
+C0105,South,Small Business
+C0106,East,Consumer
+C0107,North,Consumer
+C0108,North,Consumer
+C0109,NORTH,Consumer
+C0110,South,Consumer
+C0111,South,Consumer
+C0112,South,Consumer
+C0113,South,Consumer
+C0114,West,Consumer
+C0115,South,Consumer
+C0116,South,Consumer
+C0117,East,Consumer
+C0118,North,Consumer
+C0119,South,Consumer
+C0120,East,Consumer
+C0121,West,Consumer
+C0122,North,Consumer
+C0123,South,Small Business
+C0124,SOUTH,Consumer
+C0125,West,Consumer
+C0126,West,Consumer
+C0127,East,Consumer
+C0128,North,Consumer
+C0129,North,Consumer
+C0130,South,Consumer
+C0131,East,Consumer
+C0132,South,Consumer
+C0133,North,Consumer
+C0134,North,Consumer
+C0135,East,Consumer
+C0136,North,Consumer
+C0137,East,Consumer
+C0138,West,Consumer
+C0139,West,Consumer
+C0140,West,Consumer
+C0141,East,Consumer
+C0142,West,Consumer
+C0143,East,Consumer
+C0144,West,Consumer
+C0145,North,Consumer
+C0146,East,Consumer
+C0147,South,Consumer
+C0148,West,Consumer
+C0149,South,Consumer
+C0150,West,Consumer
+C0151,East,Consumer
+C0152,West,Consumer
+C0153,East,Consumer
+C0154,East,Consumer
+C0155,North,Consumer
+C0156,South,Small Business
+C0157,North,Consumer
+C0158,South,Consumer
+C0159,West,Consumer
+C0160,West,Consumer
+C0161,North,Consumer
+C0162,South,Consumer
+C0163,North,Consumer
+C0164,North,Consumer
+C0165,South,Consumer
+C0166,West,Consumer
+C0167,East,Consumer
+C0168,South,Consumer
+C0169,East,Consumer
+C0170,South,Consumer
+C0171,West,Consumer
+C0172,West,Consumer
+C0173,North,Consumer
+C0174,North,Consumer
+C0174,North,Consumer
+C0175,North,Consumer
+C0176,West,Consumer
+C0177,South,Consumer
+C0178,West,Consumer
+C0179,West,Consumer
+C0180,East,Consumer
+C0181,South,Consumer
+C0182,North,Small Business
+C0183,West,Consumer
+C0184,East,Consumer
+C0185,West,Small Business
+C0186,North,Consumer
+C0187,South,Consumer
+C0188,North,Consumer
+C0189,East,Consumer
+C0190,East,Consumer
+C0191,West,Consumer
+C0192,North,Consumer
+C0193,East,Consumer
+C0194,North,Consumer
+C0195,South,Consumer
+C0196,East,Consumer
+C0197,West,Consumer
+C0198,South,Consumer
+C0199,North,Consumer
+C0200,East,Consumer
+C0201,NORTH,Consumer
+C0202,West,Consumer
+C0203,North,Consumer
+C0204,North,Small Business
+C0205,East,Consumer
+C0206,West,Consumer
+C0207,West,Consumer
+C0208,West,Consumer
+C0209,South,Consumer
+C0210,South,Consumer
+C0211,South ,Consumer
+C0212,South,Consumer
+C0213,West,Consumer
+C0214,East,Small Business
+C0215,West,Consumer
+C0216,East,Consumer
+C0217,East,Consumer
+C0218,South,Consumer
+C0219,North,Small Business
+C0220,West ,Consumer
+C0221,West,Small Business
+C0222,South,Consumer
+C0223,West,Small Business
+C0224,South,Consumer
+C0225,East,Small Business
+C0226,North,Consumer
+C0227,North,Consumer
+C0228,West,Consumer
+C0229,North,Consumer
+C0230,East,Consumer
+C0231,West,Consumer
+C0232,North,Consumer
+C0233,North,Small Business
+C0234,West,Small Business
+C0235,South,Consumer
+C0236,North,Consumer
+C0237,East,Consumer
+C0238,North,Consumer
+C0239,West,Consumer
+C0240,East,Consumer
+C0241,East,Consumer
+C0242,West,Consumer
+C0243,North,Consumer
+C0244,East,Consumer
+C0245,South,Consumer
+C0246,South,Consumer
+C0247,North,Consumer
+C0248,South,Consumer
+C0249,North,Consumer
+C0250,West,Consumer
+C0251,South,Small Business
+C0252,East,Consumer
+C0253,West,Consumer
+C0254,North,Consumer
+C0255,South,Consumer
+C0256,East,Consumer
+C0257,East,Consumer
+C0258,West,Small Business
+C0259,West,Small Business
+C0260,North,Consumer
+C0261,North,Consumer
+C0262,East,Consumer
+C0263,East,Consumer
+C0264,South,Consumer
+C0265,North,Consumer
+C0266,North,Consumer
+C0267,West,Consumer
+C0268,South,Consumer
+C0269,East,Consumer
+C0270,East,Consumer
+C0271,South,Consumer
+C0272,North,Consumer
+C0273,West,Consumer
+C0274,West,Consumer
+C0275,East,Consumer
+C0276,East,Consumer
+C0277,South,Small Business
+C0278,South,Consumer
+C0279,East,Small Business
+C0280,West,Consumer
+C0281,South,Consumer
+C0282,West,Consumer
+C0283,North,Small Business
+C0284,West,Consumer
+C0285,East,Consumer
+C0286,South,Consumer
+C0287,North,Consumer
+C0288,South,Consumer
+C0289,East,Consumer
+C0290,South,Consumer
+C0291,West,Consumer
+C0292,South,Consumer
+C0293,West,Consumer
+C0294,North,Consumer
+C0295,South,Consumer
+C0296,South,Consumer
+C0297,East,Consumer
+C0298,North,Small Business
+C0299,South,Consumer
+C0300,WEST,Consumer
+C0301,North,Consumer
+C0302,East,Consumer
+C0303,North,Consumer
+C0304,North,Consumer
+C0305,South,Consumer
+C0306,South,Consumer
+C0307,South ,Consumer
+C0308,East,Consumer
+C0309,East,Small Business
+C0310,North,Consumer
+C0311,North,Consumer
+C0312,North,Consumer
+C0313,South,Consumer
+C0314,South,Consumer
+C0315,South,Consumer
+C0316,West,Consumer
+C0317,North,Small Business
+C0318,South,Consumer
+C0319,West,Small Business
+C0320,West,Small Business
+C0321,North,Small Business
+C0322,East,Small Business
+C0323,East,Consumer
+C0324,East,Consumer
+C0325,East,Consumer
+C0326,West,Consumer
+C0327,North,Small Business
+C0328,North,Small Business
+C0329,North,Consumer
+C0330,West,Consumer
+C0331,North,Consumer
+C0332,South ,Small Business
+C0333,South,Consumer
+C0334,South,Small Business
+C0335,West,Consumer
+C0336,West,Consumer
+C0337,East,Consumer
+C0338,East,Consumer
+C0339,North,Small Business
+C0340,North,Consumer
+C0341,East,Consumer
+C0342,West,Consumer
+C0343,East,Consumer
+C0344,South,Consumer
+C0345,North,Small Business
+C0346,North,Small Business
+C0347,East,Consumer
+C0348,South,Consumer
+C0349,East,Consumer
+C0350,West,Consumer
+C0351,North,Consumer
+C0352,East,Consumer
+C0353,West,Consumer
+C0354,East,Consumer
+C0355,South,Consumer
+C0356,North,Small Business
+C0357,North,Consumer
+C0358,North,Consumer
+C0359,North,Consumer
+C0360,West,Consumer
+C0361,North,Consumer
+C0362,West,Consumer
+C0363,East,Consumer
+C0364,South,Small Business
+C0365,East,Consumer
+C0366,East,Consumer
+C0367,NORTH,Consumer
+C0368,North,Consumer
+C0369,South,Consumer
+C0370,East,Consumer
+C0371,West,Small Business
+C0372,South,Consumer
+C0373,East,Consumer
+C0374,North,Consumer
+C0375,West,Consumer
+C0376,South,Consumer
+C0377,East,Consumer
+C0378,North,Consumer
+C0379,South,Consumer
+C0380,South,Small Business
+C0381,South,Small Business
+C0382,South,Consumer
+C0383,South,Consumer
+C0384,South,Consumer
+C0385,West,Consumer
+C0386,East ,Consumer
+C0387,East,Consumer
+C0388,East,Small Business
+C0389,South,Consumer
+C0390,South,Consumer
+C0391,West,Consumer
+C0392,East,Consumer
+C0393,East,Consumer
+C0394,EAST,Small Business
+C0395,East,Consumer
+C0396,South,Consumer
+C0397,North,Consumer
+C0398,South,Consumer
+C0399,South,Consumer
+C0400,East,Consumer
+C0401,East,Consumer
+C0402,South,Consumer
+C0403,West,Consumer
+C0404,East,Consumer
+C0405,West,Consumer
+C0406,North,Consumer
+C0407,East,Consumer
+C0408,SOUTH,Small Business
+C0409,West,Consumer
+C0410,North,Consumer
+C0411,North,Consumer
+C0412,North,Consumer
+C0413,South,Consumer
+C0414,West,Consumer
+C0415,North,Consumer
+C0416,North,Consumer
+C0417,South,Consumer
+C0418,West,Consumer
+C0419,East,Consumer
+C0420,North,Consumer
+C0421,west,Consumer
+C0422,South,Consumer
+C0423,West,Consumer
+C0423,West,Consumer
+C0424,East,Consumer
+C0425,North,Consumer
+C0426,North,Consumer
+C0427,West,Consumer
+C0428,North,Small Business
+C0429,South,Consumer
+C0430,North,Small Business
+C0431,South,Consumer
+C0432,South,Consumer
+C0433,South,Consumer
+C0434,North,Consumer
+C0435,West,Consumer
+C0436,East,Consumer
+C0437,East,Consumer
+C0438,South,Consumer
+C0439,West,Consumer
+C0440,West,Consumer
+C0441,East,Consumer
+C0442,South,Small Business
+C0443,East,Consumer
+C0444,East,Consumer
+C0445,East,Consumer
+C0446,East,Small Business
+C0447,North,Consumer
+C0448,West,Consumer
+C0449,East,Consumer
+C0450,East,Consumer
+C0451,East,Consumer
+C0452,South,Consumer
+C0453,South,Consumer
+C0454,South,Consumer
+C0455,North,Consumer
+C0456,East,Consumer
+C0457,West,Consumer
+C0457,West,Consumer
+C0458,South,Small Business
+C0459,West,Consumer
+C0460,West,Small Business
+C0461,North,Consumer
+C0462,East,Consumer
+C0463,South,Small Business
+C0464,East,Consumer
+C0465,South,Consumer
+C0466,East,Consumer
+C0467,West,Small Business
+C0468,West,Consumer
+C0469,East,Consumer
+C0470,East,Consumer
+C0471,South,Consumer
+C0472,East,Consumer
+C0473,South,Consumer
+C0474,East,Consumer
+C0475,South,Consumer
+C0476,East,Consumer
+C0477,South,Consumer
+C0478,West,Consumer
+C0479,North,Consumer
+C0480,West,Consumer
+C0481,North,Consumer
+C0482,North,Consumer
+C0483,East,Consumer
+C0484,South,Consumer
+C0485,North,Consumer
+C0486,South,Consumer
+C0487,South,Consumer
+C0488,North,Consumer
+C0489,East,Small Business
+C0490,North,Consumer
+C0491,South,Consumer
+C0492,North,Small Business
+C0493,South,Consumer
+C0494,West,Consumer
+C0495,East,Consumer
+C0496,South ,Small Business
+C0497,North,Consumer
+C0498,North,Consumer
+C0499,South,Consumer
+C0500,West,Consumer
+C0501,East,Consumer
+C0502,North,Consumer
+C0503,North,Consumer
+C0504,North,Consumer
+C0505,South,Consumer
+C0506,West,Consumer
+C0507,East,Consumer
+C0508,South,Consumer
+C0509,North,Consumer
+C0510,East,Consumer
+C0511,South,Small Business
+C0512,North,Consumer
+C0513,North,Consumer
+C0514,North,Consumer
+C0515,West,Consumer
+C0516,South,Small Business
+C0517,West,Consumer
+C0518,South,Consumer
+C0519,south,Consumer
+C0520,South,Small Business
+C0521,West,Small Business
+C0522,West,Consumer
+C0523,West,Consumer
+C0524,North,Small Business
+C0525,South,Consumer
+C0526,South,Consumer
+C0527,East,Consumer
+C0528,East,Consumer
+C0529,East,Consumer
+C0530,South,Consumer
+C0531,North,Consumer
+C0532,South,Consumer
+C0533,West,Consumer
+C0534,South,Small Business
+C0535,South,Consumer
+C0536,South,Consumer
+C0537,East,Consumer
+C0538,North,Consumer
+C0539,North,Consumer
+C0540,North,Small Business
+C0541,South,Consumer
+C0542,South,Consumer
+C0543,North,Consumer
+C0544,South,Consumer
+C0545,West ,Consumer
+C0546,East,Consumer
+C0547,East,Consumer
+C0548,South,Consumer
+C0549,West,Consumer
+C0550,West,Consumer
+C0551,South,Consumer
+C0552,South,Consumer
+C0553,South,Consumer
+C0554,North,Consumer
+C0555,South,Consumer
+C0556,West,Consumer
+C0557,South,Consumer
+C0558,West,Consumer
+C0559,South,Consumer
+C0560,West,Small Business
+C0561,East,Consumer
+C0562,East,Consumer
+C0563,North,Consumer
+C0564,North,Consumer
+C0564,North,Consumer
+C0565,West,Consumer
+C0566,North,Consumer
+C0567,North,Consumer
+C0568,North,Consumer
+C0569,South,Consumer
+C0570,East,Consumer
+C0571,East,Consumer
+C0572,South,Consumer
+C0573,South,Consumer
+C0574,North,Consumer
+C0575,South,Consumer
+C0576,South,Consumer
+C0577,East,Consumer
+C0578,South,Consumer
+C0579,North,Consumer
+C0580,East,Consumer
+C0581,South,Consumer
+C0582,South,Consumer
+C0583,North,Consumer
+C0584,South,Consumer
+C0585,East,Consumer
+C0586,South,Consumer
+C0587,South,Consumer
+C0588,South,Consumer
+C0589,West,Consumer
+C0590,East,Consumer
+C0591,South,Consumer
+C0592,West,Small Business
+C0593,East ,Consumer
+C0594,East,Small Business
+C0595,East,Consumer
+C0596,East,Consumer
+C0597,West,Small Business
+C0598,South,Consumer
+C0599,West,Consumer
+C0600,South,Small Business
+C0601,North,Consumer
+C0602,West,Consumer
+C0603,South,Consumer
+C0604,South,Consumer
+C0605,West,Consumer
+C0606,West,Consumer
+C0607,East,Consumer
+C0608,North,Consumer
+C0609,South,Consumer
+C0610,South,Consumer
+C0611,EAST,Consumer
+C0612,South,Consumer
+C0613,South,Consumer
+C0614,West,Consumer
+C0615,North,Consumer
+C0616,East,Consumer
+C0617,South,Consumer
+C0618,West,Consumer
+C0619,North,Small Business
+C0620,South,Small Business
+C0621,South,Consumer
+C0622,East,Consumer
+C0623,West,Small Business
+C0624,South,Consumer
+C0625,East,Consumer
+C0626,South,Consumer
+C0627,South,Consumer
+C0628,South,Consumer
+C0629,West,Consumer
+C0630,West,Consumer
+C0631,West,Consumer
+C0632,North,Consumer
+C0633,West,Consumer
+C0634,West,Consumer
+C0635,West,Consumer
+C0636,West,Consumer
+C0637,South,Consumer
+C0638,West,Consumer
+C0639,North,Consumer
+C0640,West,Consumer
+C0641,North,Consumer
+C0642,North,Consumer
+C0643,West,Consumer
+C0644,West,Consumer
+C0645,West,Consumer
+C0646,WEST,Consumer
+C0647,North,Consumer
+C0648,West,Consumer
+C0649,South,Consumer
+C0650,South,Consumer
+C0651,South,Consumer
+C0652,South,Consumer
+C0653,East,Small Business
+C0654,South,Consumer
+C0655,East,Consumer
+C0656,North,Consumer
+C0657,West,Consumer
+C0658,South,Consumer
+C0659,South,Consumer
+C0660,North,Consumer
+C0661,South,Consumer
+C0662,North,Consumer
+C0663,North,Consumer
+C0664,South,Consumer
+C0665,West,Consumer
+C0666,South,Consumer
+C0667,West,Small Business
+C0668,East,Consumer
+C0669,East,Small Business
+C0670,North,Small Business
+C0671,South,Consumer
+C0672,South,Small Business
+C0673,South,Consumer
+C0674,East,Small Business
+C0675,West,Small Business
+C0676,West,Consumer
+C0677,East,Consumer
+C0678,East,Small Business
+C0679,EAST,Consumer
+C0680,West,Consumer
+C0681,West,Consumer
+C0682,South,Consumer
+C0683,North,Consumer
+C0684,North,Consumer
+C0685,West,Consumer
+C0686,South,Consumer
+C0687,West,Consumer
+C0688,North,Consumer
+C0689,East,Consumer
+C0690,South,Consumer
+C0691,North,Consumer
+C0692,South,Small Business
+C0693,South,Consumer
+C0694,South,Consumer
+C0695,West,Consumer
+C0696,North,Consumer
+C0697,West,Consumer
+C0698,East,Small Business
+C0699,South,Consumer
+C0700,West,Small Business
+C0701,south,Consumer
+C0702,East,Consumer
+C0703,South,Consumer
+C0704,West,Consumer
+C0705,East,Consumer
+C0706,West,Consumer
+C0707,East,Consumer
+C0708,South,Small Business
+C0709,East,Consumer
+C0710,North,Consumer
+C0711,South,Consumer
+C0712,North,Consumer
+C0713,North,Consumer
+C0714,South,Small Business
+C0715,West,Small Business
+C0716,North,Consumer
+C0717,West,Consumer
+C0718,North,Consumer
+C0719,East,Consumer
+C0720,NORTH,Consumer
+C0721,North,Consumer
+C0722,East,Small Business
+C0723,North,Consumer
+C0724,East,Consumer
+C0725,East,Consumer
+C0726,South,Consumer
+C0727,SOUTH,Small Business
+C0728,East,Consumer
+C0729,South,Consumer
+C0730,East,Consumer
+C0731,East,Consumer
+C0732,West,Consumer
+C0733,East,Consumer
+C0734,South,Consumer
+C0735,East,Consumer
+C0736,East,Consumer
+C0737,West,Consumer
+C0738,North,Small Business
+C0739,North,Consumer
+C0740,South,Consumer
+C0741,West,Consumer
+C0742,West,Consumer
+C0743,South,Consumer
+C0744,West,Consumer
+C0745,East,Consumer
+C0746,North,Consumer
+C0747,North,Small Business
+C0748,North,Consumer
+C0749,East,Consumer
+C0750,South,Consumer
+C0751,North,Consumer
+C0752,North,Consumer
+C0753,West,Small Business
+C0754,South,Consumer
+C0755,East,Consumer
+C0756,North,Consumer
+C0757,East,Consumer
+C0758,East,Consumer
+C0759,South,Consumer
+C0760,South,Consumer
+C0761,East,Consumer
+C0762,East,Consumer
+C0763,West,Consumer
+C0764,SOUTH,Consumer
+C0765,East,Consumer
+C0766,South,Consumer
+C0767,South,Consumer
+C0768,North,Consumer
+C0769,West,Consumer
+C0770,west,Consumer
+C0771,South,Consumer
+C0772,South,Consumer
+C0773,North,Consumer
+C0774,West,Consumer
+C0775,North,Consumer
+C0776,North,Consumer
+C0777,South,Consumer
+C0778,South,Consumer
+C0779,north,Small Business
+C0780,North,Consumer
+C0781,South,Consumer
+C0782,North ,Small Business
+C0783,West,Consumer
+C0784,South,Small Business
+C0785,WEST,Consumer
+C0786,West,Consumer
+C0787,South,Consumer
+C0788,South,Consumer
+C0789,West,Consumer
+C0789,West,Consumer
+C0790,West,Consumer
+C0791,South,Small Business
+C0792,South ,Small Business
+C0793,South,Consumer
+C0794,South,Consumer
+C0795,North,Consumer
+C0796,East,Consumer
+C0797,North,Consumer
+C0798,South,Consumer
+C0799,South,Consumer
+C0800,West ,Consumer
+C0801,West,Consumer
+C0802,West,Consumer
+C0803,East,Small Business
+C0804,West,Small Business
+C0805,West,Consumer
+C0806,South,Consumer
+C0807,South,Consumer
+C0808,West,Consumer
+C0809,North ,Small Business
+C0810,West,Consumer
+C0811,North,Consumer
+C0812,East,Consumer
+C0813,East,Consumer
+C0814,East,Consumer
+C0815,North,Consumer
+C0816,North,Small Business
+C0817,East,Consumer
+C0818,East,Consumer
+C0819,North,Small Business
+C0820,North,Consumer
+C0821,North,Consumer
+C0822,South,Consumer
+C0823,South,Consumer
+C0824,South ,Consumer
+C0825,South,Consumer
+C0826,North,Consumer
+C0827,South,Consumer
+C0828,South,Small Business
+C0829,East,Consumer
+C0830,East,Small Business
+C0831,West,Consumer
+C0832,North,Consumer
+C0833,North,Consumer
+C0834,West,Consumer
+C0835,East,Consumer
+C0836,South,Consumer
+C0837,South,Consumer
+C0838,East,Small Business
+C0839,East,Consumer
+C0840,South,Consumer
+C0841,West,Consumer
+C0842,East,Consumer
+C0843,South,Small Business
+C0844,South,Small Business
+C0845,West,Consumer
+C0846,South,Consumer
+C0847,North,Consumer
+C0848,South,Consumer
+C0849,North,Consumer
+C0850,West,Consumer
+C0851,North,Small Business
+C0852,North,Consumer
+C0853,South,Consumer
+C0854,North,Consumer
+C0855,West,Consumer
+C0856,North,Small Business
+C0857,North,Consumer
+C0858,West,Consumer
+C0859,West,Consumer
+C0860,North,Consumer
+C0861,North,Consumer
+C0862,East,Consumer
+C0863,South,Consumer
+C0864,East,Small Business
+C0865,East,Consumer
+C0866,East,Consumer
+C0867,East,Small Business
+C0868,East,Consumer
+C0869,North,Small Business
+C0870,East,Consumer
+C0871,east,Consumer
+C0872,North,Consumer
+C0873,West,Consumer
+C0874,South,Consumer
+C0875,South,Consumer
+C0876,South,Consumer
+C0877,West,Consumer
+C0878,West,Consumer
+C0879,East,Small Business
+C0880,South,Consumer
+C0881,West,Consumer
+C0882,North ,Consumer
+C0883,West,Consumer
+C0884,East,Consumer
+C0885,North,Consumer
+C0886,South,Consumer
+C0887,North,Consumer
+C0888,South,Consumer
+C0889,South,Consumer
+C0890,South,Small Business
+C0891,North,Consumer
+C0892,East,Consumer
+C0893,South,Consumer
+C0894,west,Consumer
+C0895,North,Consumer
+C0896,South,Consumer
+C0897,South,Consumer
+C0898,West,Consumer
+C0899,North,Consumer
+C0900,West,Consumer
+C0901,West,Consumer
+C0902,East,Consumer
+C0903,West,Consumer
+C0904,East,Consumer
+C0905,East,Consumer
+C0906,South,Consumer
+C0907,South,Consumer
+C0908,South,Consumer
+C0909,South,Consumer
+C0910,South,Consumer
+C0911,East,Consumer
+C0912,West,Consumer
+C0913,South,Consumer
+C0914,East,Consumer
+C0915,East,Consumer
+C0916,South,Small Business
+C0917,West,Consumer
+C0918,North,Consumer
+C0919,North,Consumer
+C0920,West,Consumer
+C0921,South,Small Business
+C0922,South,Consumer
+C0923,South,Consumer
+C0924,North,Consumer
+C0925,West,Consumer
+C0926,South,Small Business
+C0927,South,Consumer
+C0928,South,Consumer
+C0929,West,Consumer
+C0930,South,Consumer
+C0931,North,Consumer
+C0932,North,Consumer
+C0933,North,Consumer
+C0934,North,Consumer
+C0935,South,Consumer
+C0936,South,Consumer
+C0937,West,Consumer
+C0938,North,Consumer
+C0939,South,Consumer
+C0940,South,Consumer
+C0941,WEST,Small Business
+C0942,south,Consumer
+C0943,South,Consumer
+C0944,South,Consumer
+C0945,South,Consumer
+C0946,East,Consumer
+C0947,South,Consumer
+C0948,North,Consumer
+C0949,West,Consumer
+C0950,South,Consumer
+C0951,West,Consumer
+C0952,East,Consumer
+C0953,North,Consumer
+C0954,West,Small Business
+C0955,North,Consumer
+C0956,West,Small Business
+C0957,South,Consumer
+C0958,South,Consumer
+C0959,South,Consumer
+C0960,West,Consumer
+C0961,South ,Consumer
+C0962,East,Consumer
+C0963,West,Consumer
+C0964,East,Consumer
+C0965,North,Consumer
+C0966,North,Consumer
+C0967,West,Consumer
+C0968,North,Consumer
+C0969,West ,Consumer
+C0970,North,Consumer
+C0971,East,Consumer
+C0972,South,Small Business
+C0973,East,Consumer
+C0974,South,Consumer
+C0975,North,Consumer
+C0976,North,Small Business
+C0977,West,Small Business
+C0978,North,Consumer
+C0979,West,Consumer
+C0980,East,Consumer
+C0981,West,Consumer
+C0982,South,Consumer
+C0983,South,Consumer
+C0984,East,Small Business
+C0985,West,Consumer
+C0986,South,Consumer
+C0987,West,Consumer
+C0988,West,Consumer
+C0989,South,Small Business
+C0990,South,Small Business
+C0990,South,Small Business
+C0991,North ,Consumer
+C0992,West,Consumer
+C0993,North,Consumer
+C0994,South,Consumer
+C0995,South,Consumer
+C0996,West,Small Business
+C0997,South,Small Business
+C0998,West,Consumer
+C0999,South,Consumer
+C1000,South,Consumer
+C1001,East,Consumer
+C1002,East,Small Business
+C1003,South,Small Business
+C1004,South,Consumer
+C1005,South,Consumer
+C1006,South,Consumer
+C1007,West ,Consumer
+C1008,West,Consumer
+C1009,North,Small Business
+C1010,South,Consumer
+C1011,West,Consumer
+C1012,South,Small Business
+C1013,North,Small Business
+C1014,South,Consumer
+C1015,South,Consumer
+C1016,South,Consumer
+C1017,East,Consumer
+C1018,North,Consumer
+C1019,South,Consumer
+C1020,West,Consumer
+C1021,North,Consumer
+C1022,South,Consumer
+C1023,South,Consumer
+C1024,West,Consumer
+C1025,South,Consumer
+C1026,West,Consumer
+C1027,South,Consumer
+C1028,West,Consumer
+C1029,WEST,Consumer
+C1030,South,Consumer
+C1031,west,Consumer
+C1032,East,Consumer
+C1033,South,Consumer
+C1034,South,Consumer
+C1035,South,Consumer
+C1036,North,Consumer
+C1037,West,Consumer
+C1038,East,Consumer
+C1039,North,Consumer
+C1040,East,Consumer
+C1041,East,Consumer
+C1042,North,Consumer
+C1043,North,Small Business
+C1044,South,Consumer
+C1045,South,Consumer
+C1046,South,Consumer
+C1047,South,Consumer
+C1048,South,Consumer
+C1049,South,Consumer
+C1050,North,Consumer
+C1051,West,Consumer
+C1052,North,Small Business
+C1053,North,Consumer
+C1054,South,Consumer
+C1055,North,Consumer
+C1056,South,Consumer
+C1057,South,Consumer
+C1058,East,Consumer
+C1059,East,Consumer
+C1060,North,Consumer
+C1061,East,Small Business
+C1062,North,Consumer
+C1063,South,Consumer
+C1064,South,Consumer
+C1065,East,Consumer
+C1066,WEST,Small Business
+C1067,East,Small Business
+C1068,North,Small Business
+C1069,South,Consumer
+C1070,North,Consumer
+C1071,North ,Consumer
+C1072,North,Consumer
+C1073,West,Consumer
+C1074,East,Small Business
+C1075,North,Consumer
+C1076,West,Small Business
+C1077,South,Consumer
+C1078,North,Small Business
+C1079,South,Consumer
+C1080,North,Consumer
+C1081,North,Consumer
+C1082,West,Consumer
+C1083,South,Consumer
+C1084,West,Consumer
+C1085,North,Consumer
+C1086,East,Consumer
+C1087,West,Consumer
+C1088,South,Consumer
+C1089,East,Consumer
+C1090,East,Consumer
+C1091,North,Consumer
+C1092,East,Consumer
+C1093,South,Consumer
+C1094,South,Consumer
+C1095,South,Consumer
+C1096,South,Consumer
+C1097,East,Small Business
+C1098,East,Small Business
+C1099,North,Consumer
+C1100,East,Consumer
+C1101,North,Consumer
+C1102,South,Consumer
+C1103,South,Consumer
+C1104,South,Consumer
+C1105,West,Consumer
+C1106,North,Small Business
+C1107,South,Small Business
+C1108,North,Small Business
+C1109,North,Consumer
+C1110,South,Small Business
+C1110,South,Small Business
+C1111,North,Consumer
+C1112,West,Consumer
+C1113,West,Consumer
+C1114,North,Consumer
+C1115,East,Consumer
+C1116,West,Consumer
+C1117,West,Consumer
+C1118,North,Consumer
+C1119,South,Consumer
+C1120,North,Consumer
+C1121,East,Consumer
+C1122,South,Consumer
+C1123,North,Consumer
+C1124,South,Small Business
+C1125,North,Consumer
+C1126,East,Consumer
+C1127,West,Consumer
+C1128,East,Consumer
+C1129,South,Small Business
+C1130,North,Consumer
+C1131,South,Consumer
+C1132,West,Consumer
+C1133,West,Consumer
+C1134,West,Consumer
+C1135,South,Consumer
+C1136,North,Consumer
+C1137,North,Consumer
+C1138,North,Consumer
+C1139,South,Consumer
+C1140,South,Consumer
+C1141,South,Consumer
+C1142,South,Consumer
+C1143,East,Consumer
+C1144,South,Consumer
+C1145,North,Consumer
+C1146,North,Consumer
+C1147,East,Consumer
+C1148,West,Consumer
+C1149,North,Consumer
+C1150,East,Consumer
+C1151,South,Consumer
+C1152,South,Small Business
+C1153,East,Consumer
+C1154,South,Consumer
+C1155,North,Consumer
+C1156,West,Consumer
+C1157,East,Consumer
+C1158,North,Consumer
+C1159,North,Consumer
+C1160,South,Consumer
+C1161,North,Consumer
+C1162,South,Consumer
+C1163,West,Consumer
+C1164,West,Consumer
+C1165,West,Consumer
+C1166,West,Consumer
+C1167,South,Consumer
+C1168,North,Consumer
+C1169,East,Small Business
+C1170,East,Consumer
+C1171,East,Small Business
+C1172,West,Consumer
+C1173,East,Consumer
+C1174,East,Small Business
+C1175,South,Consumer
+C1176,East,Consumer
+C1177,West,Consumer
+C1178,south,Small Business
+C1179,South,Consumer
+C1180,West,Consumer
+C1181,North,Consumer
+C1182,North,Consumer
+C1183,North,Consumer
+C1184,North,Consumer
+C1185,West,Consumer
+C1186,South ,Consumer
+C1187,North,Consumer
+C1188,West,Consumer
+C1189,North,Consumer
+C1190,West,Consumer
+C1191,East,Consumer
+C1192,South,Consumer
+C1193,East,Consumer
+C1194,East,Consumer
+C1195,South,Consumer
+C1196,West,Small Business
+C1197,East,Consumer
+C1198,East,Consumer
+C1199,South,Consumer
+C1200,South,Consumer
+C1201,West,Consumer
+C1202,North,Consumer
+C1203,East,Consumer
+C1204,South,Consumer
+C1205,South,Consumer
+C1206,East,Consumer
+C1207,West,Small Business
+C1208,West,Consumer
+C1209,South,Consumer
+C1210,South,Consumer
+C1211,South,Consumer
+C1212,East,Consumer
+C1213,East,Consumer
+C1214,South,Consumer
+C1215,North,Consumer
+C1216,North,Consumer
+C1217,North,Consumer
+C1218,south,Consumer
+C1219,West,Consumer
+C1220,West,Consumer
+C1221,West,Consumer
+C1222,North,Small Business
+C1223,East,Consumer
+C1224,East,Consumer
+C1225,West,Consumer
+C1226,West,Consumer
+C1227,South,Consumer
+C1228,South,Small Business
+C1229,West,Consumer
+C1230,South,Consumer
+C1231,West,Consumer
+C1232,South ,Consumer
+C1233,South,Consumer
+C1234,North,Consumer
+C1235,North,Small Business
+C1236,East,Consumer
+C1237,North,Consumer
+C1238,North,Consumer
+C1239,South,Consumer
+C1240,South,Consumer
+C1241,West,Small Business
+C1242,West,Consumer
+C1243,South,Consumer
+C1244,East,Small Business
+C1245,North,Consumer
+C1246,East,Consumer
+C1247,South,Consumer
+C1248,North,Consumer
+C1249,North,Consumer
+C1250,North,Consumer
+C1251,East,Consumer
+C1252,West,Consumer
+C1253,North,Consumer
+C1254,South,Small Business
+C1255,South,Consumer
+C1256,North,Consumer
+C1257,South,Small Business
+C1258,North,Small Business
+C1259,West,Consumer
+C1260,North,Consumer
+C1261,West,Consumer
+C1262,North,Consumer
+C1263,West,Consumer
+C1264,West,Consumer
+C1265,East,Consumer
+C1266,North,Small Business
+C1267,North,Consumer
+C1268,North,Consumer
+C1269,East,Consumer
+C1270,North,Small Business
+C1271,North,Small Business
+C1272,North,Consumer
+C1273,south,Consumer
+C1274,East,Consumer
+C1275,South,Consumer
+C1276,North,Consumer
+C1277,South,Small Business
+C1278,West,Consumer
+C1279,South,Consumer
+C1280,West,Consumer
+C1281,South,Consumer
+C1282,West,Small Business
+C1283,West,Consumer
+C1284,East,Consumer
+C1285,North,Consumer
+C1286,South,Consumer
+C1287,East,Small Business
+C1288,East,Consumer
+C1289,South,Consumer
+C1290,East,Consumer
+C1291,East,Consumer
+C1292,North,Small Business
+C1293,North,Consumer
+C1294,West,Consumer
+C1295,West,Consumer
+C1296,North,Consumer
+C1297,South,Consumer
+C1298,West,Consumer
+C1299,North,Consumer
+C1300,East,Consumer
+C1301,North,Consumer
+C1302,South,Consumer
+C1303,North,Consumer
+C1304,West,Consumer
+C1305,South,Small Business
+C1306,East,Consumer
+C1307,West,Consumer
+C1308,North,Consumer
+C1309,North,Consumer
+C1310,North,Consumer
+C1311,West,Consumer
+C1312,North,Small Business
+C1313,North,Consumer
+C1314,South,Consumer
+C1315,South,Consumer
+C1316,North,Consumer
+C1317,East,Consumer
+C1318,West,Consumer
+C1319,South,Consumer
+C1320,North,Consumer
+C1321,South,Consumer
+C1322,West,Consumer
+C1323,North,Consumer
+C1324,East,Consumer
+C1325,West,Consumer
+C1326,North,Consumer
+C1327,North,Consumer
+C1328,East,Consumer
+C1329,West,Consumer
+C1330,South,Consumer
+C1331,East,Consumer
+C1332,West,Consumer
+C1333,East,Consumer
+C1334,SOUTH,Consumer
+C1335,North,Consumer
+C1336,North,Consumer
+C1337,South,Consumer
+C1338,East,Consumer
+C1339,North,Consumer
+C1340,East,Consumer
+C1341,West,Consumer
+C1342,North,Consumer
+C1343,East,Consumer
+C1344,South,Consumer
+C1345,East,Consumer
+C1346,West,Consumer
+C1347,South,Consumer
+C1348,South,Consumer
+C1349,South,Consumer
+C1350,East,Consumer
+C1351,South,Consumer
+C1352,South,Small Business
+C1353,West,Consumer
+C1354,South,Consumer
+C1355,North,Consumer
+C1356,North,Consumer
+C1357,South,Consumer
+C1358,West,Consumer
+C1359,South,Consumer
+C1360,North,Consumer
+C1361,East,Consumer
+C1362,West,Consumer
+C1363,South,Consumer
+C1364,East,Consumer
+C1365,East,Consumer
+C1366,North,Consumer
+C1367,South,Consumer
+C1368,North,Small Business
+C1369,West,Consumer
+C1370,West,Consumer
+C1371,South,Small Business
+C1372,North,Consumer
+C1373,West,Consumer
+C1374,South,Consumer
+C1375,South,Small Business
+C1376,North,Small Business
+C1377,West,Consumer
+C1378,East,Small Business
+C1379,South,Small Business
+C1380,South,Consumer
+C1381,North,Small Business
+C1382,South,Consumer
+C1383,South,Consumer
+C1384,South,Consumer
+C1385,North,Consumer
+C1386,East,Consumer
+C1387,West,Consumer
+C1388,North,Consumer
+C1389,South,Consumer
+C1390,North,Consumer
+C1391,East,Small Business
+C1392,South ,Consumer
+C1393,West,Consumer
+C1394,North,Consumer
+C1395,East,Consumer
+C1396,North,Consumer
+C1397,North,Small Business
+C1398,East,Consumer
+C1399,South,Consumer
+C1400,West,Consumer
+C1401,North,Consumer
+C1402,North,Consumer
+C1403,South,Consumer
+C1404,West,Consumer
+C1405,West,Consumer
+C1406,South,Small Business
+C1407,East,Small Business
+C1408,North,Consumer
+C1409,East,Consumer
+C1410,West,Consumer
+C1411,North,Consumer
+C1412,North,Consumer
+C1413,south,Consumer
+C1414,East,Consumer
+C1415,East,Small Business
+C1416,North,Consumer
+C1417,South,Small Business
+C1418,East,Consumer
+C1419,South,Consumer
+C1420,South,Consumer
+C1421,West,Consumer
+C1422,South,Consumer
+C1423,East,Consumer
+C1424,North,Consumer
+C1425,South,Consumer
+C1426,North,Small Business
+C1427,North,Consumer
+C1428,East,Consumer
+C1429,North,Consumer
+C1430,South,Consumer
+C1431,North,Consumer
+C1432,North,Consumer
+C1433,North,Consumer
+C1434,South,Consumer
+C1435,South,Small Business
+C1436,South,Consumer
+C1437,North,Consumer
+C1438,West,Consumer
+C1439,North,Consumer
+C1440,West,Consumer
+C1441,North,Small Business
+C1442,West,Consumer
+C1443,North,Consumer
+C1444,South,Small Business
+C1445,North,Small Business
+C1446,North,Consumer
+C1447,South,Consumer
+C1448,West,Consumer
+C1449,South,Consumer
+C1450,South,Consumer
+C1451,South,Consumer
+C1452,South,Consumer
+C1453,North,Consumer
+C1454,North,Consumer
+C1455,East,Consumer
+C1456,East,Consumer
+C1457,West,Small Business
+C1458,South,Consumer
+C1459,East,Consumer
+C1460,West,Small Business
+C1461,West,Small Business
+C1462,South,Consumer
+C1463,South,Consumer
+C1464,West,Consumer
+C1465,West,Consumer
+C1466,South,Consumer
+C1467,East,Consumer
+C1468,West,Consumer
+C1469,North,Consumer
+C1470,East,Consumer
+C1471,North,Consumer
+C1472,North,Small Business
+C1473,North,Consumer
+C1474,South,Consumer
+C1475,West,Consumer
+C1476,West,Consumer
+C1477,East,Small Business
+C1478,South,Small Business
+C1479,East,Consumer
+C1480,South,Consumer
+C1481,South,Consumer
+C1482,West,Consumer
+C1483,South,Consumer
+C1484,West,Consumer
+C1485,West,Consumer
+C1486,South,Consumer
+C1487,North,Consumer
+C1488,South,Consumer
+C1489,South,Consumer
+C1490,West,Consumer
+C1491,West,Consumer
+C1492,East,Consumer
+C1493,North,Consumer
+C1494,North,Small Business
+C1495,South,Consumer
+C1496,East,Consumer
+C1496,East,Consumer
+C1497,North,Small Business
+C1498,West,Consumer
+C1499,North,Consumer
+C1500,South,Consumer
+C1501,North,Consumer
+C1502,West,Consumer
+C1503,South,Consumer
+C1504,East,Consumer
+C1505,North,Consumer
+C1506,West,Consumer
+C1507,North,Consumer
+C1508,North,Consumer
+C1509,North,Consumer
+C1510,North,Consumer
+C1511,East,Consumer
+C1512,South,Consumer
+C1513,West,Consumer
+C1514,West,Consumer
+C1515,South,Consumer
+C1516,North,Consumer
+C1517,West,Consumer
+C1518,West,Consumer
+C1519,North,Consumer
+C1520,South,Consumer
+C1521,North,Consumer
+C1522,North,Consumer
+C1523,North,Consumer
+C1524,South,Consumer
+C1525,South,Consumer
+C1526,North,Consumer
+C1527,North,Consumer
+C1528,South,Small Business
+C1529,North,Consumer
+C1530,South,Consumer
+C1531,East,Consumer
+C1532,North,Consumer
+C1533,East,Consumer
+C1534,West,Consumer
+C1535,North,Consumer
+C1536,South,Consumer
+C1537,South,Consumer
+C1538,South,Small Business
+C1539,South,Consumer
+C1540,East,Consumer
+C1541,South,Consumer
+C1542,East,Consumer
+C1543,South,Consumer
+C1544,West,Consumer
+C1545,South,Small Business
+C1546,South,Consumer
+C1547,South,Consumer
+C1548,West,Consumer
+C1549,West,Consumer
+C1550,West ,Consumer
+C1551,South,Consumer
+C1552,South,Consumer
+C1553,North,Consumer
+C1554,West,Consumer
+C1555,West,Consumer
+C1556,North,Consumer
+C1557,East,Consumer
+C1558,South,Consumer
+C1559,West,Consumer
+C1560,South,Consumer
+C1561,East,Consumer
+C1562,North,Consumer
+C1563,West,Consumer
+C1564,East,Consumer
+C1565,East,Consumer
+C1566,North,Consumer
+C1567,East,Small Business
+C1568,East,Consumer
+C1569,North,Small Business
+C1570,North,Consumer
+C1571,West,Consumer
+C1572,South,Consumer
+C1573,East,Consumer
+C1574,South,Consumer
+C1575,East,Small Business
+C1576,East,Small Business
+C1577,South,Consumer
+C1578,South,Consumer
+C1579,North,Consumer
+C1580,East,Consumer
+C1581,South,Consumer
+C1582,South,Consumer
+C1583,South,Small Business
+C1584,North,Consumer
+C1585,SOUTH,Consumer
+C1586,East,Consumer
+C1587,East,Small Business
+C1588,East,Small Business
+C1589,South,Consumer
+C1590,South,Consumer
+C1591,South,Consumer
+C1592,North,Consumer
+C1593,South,Consumer
+C1594,East,Consumer
+C1595,South,Consumer
+C1596,East,Consumer
+C1597,North,Small Business
+C1598,West,Consumer
+C1599,South,Consumer
+C1600,North,Consumer
+C1601,South,Consumer
+C1602,East,Consumer
+C1603,North,Consumer
+C1604,West,Consumer
+C1605,North,Consumer
+C1606,North,Consumer
+C1607,South,Consumer
+C1608,South,Consumer
+C1609,South,Consumer
+C1610,North,Consumer
+C1611,South,Consumer
+C1612,West,Consumer
+C1613,East,Consumer
+C1614,East,Small Business
+C1615,South,Consumer
+C1616,East,Consumer
+C1617,East,Consumer
+C1618,East,Small Business
+C1619,South,Consumer
+C1620,East,Small Business
+C1621,East,Consumer
+C1622,North,Small Business
+C1623,East,Consumer
+C1624,South,Small Business
+C1625,south,Consumer
+C1626,South,Consumer
+C1627,East,Small Business
+C1628,North,Consumer
+C1629,North,Consumer
+C1630,East,Small Business
+C1631,South,Small Business
+C1632,South,Consumer
+C1633,South,Consumer
+C1634,South,Consumer
+C1635,South,Consumer
+C1636,North,Consumer
+C1637,North,Consumer
+C1638,East,Consumer
+C1639,North,Consumer
+C1640,South,Consumer
+C1641,East,Small Business
+C1642,North,Consumer
+C1643,North ,Consumer
+C1644,East,Small Business
+C1645,North,Consumer
+C1646,West,Consumer
+C1647,West,Consumer
+C1648,South,Consumer
+C1649,North,Consumer
+C1650,West,Consumer
+C1651,North,Consumer
+C1652,South,Small Business
+C1653,West,Consumer
+C1654,South,Consumer
+C1655,North,Consumer
+C1656,South,Consumer
+C1657,South,Consumer
+C1658,North,Consumer
+C1659,South,Consumer
+C1660,North,Consumer
+C1661,South,Consumer
+C1662,East,Consumer
+C1663,West,Consumer
+C1664,South,Consumer
+C1665,West,Small Business
+C1666,South,Consumer
+C1667,West,Consumer
+C1668,East,Small Business
+C1669,South,Consumer
+C1670,South,Consumer
+C1671,SOUTH,Consumer
+C1672,South,Small Business
+C1673,South,Consumer
+C1674,West,Consumer
+C1675,West,Consumer
+C1676,SOUTH,Consumer
+C1677,East,Consumer
+C1678,North,Small Business
+C1679,North,Consumer
+C1680,North,Consumer
+C1681,West,Consumer
+C1682,South,Consumer
+C1683,East,Consumer
+C1684,East,Consumer
+C1685,North,Consumer
+C1686,North,Consumer
+C1687,North,Consumer
+C1688,east,Consumer
+C1689,North,Consumer
+C1690,North,Consumer
+C1691,North,Small Business
+C1692,North,Small Business
+C1693,South,Consumer
+C1694,South,Small Business
+C1695,South,Consumer
+C1696,North,Consumer
+C1697,East,Consumer
+C1698,East,Consumer
+C1699,South,Consumer
+C1700,East,Consumer
+C1701,North,Consumer
+C1702,West,Consumer
+C1703,North,Consumer
+C1704,North,Consumer
+C1704,North,Consumer
+C1705,South,Consumer
+C1706,West,Consumer
+C1707,North,Consumer
+C1708,East,Consumer
+C1709,West,Consumer
+C1710,East,Consumer
+C1711,north,Consumer
+C1712,North,Consumer
+C1713,West,Consumer
+C1714,South,Consumer
+C1715,South,Consumer
+C1716,East,Consumer
+C1717,East,Consumer
+C1718,East,Consumer
+C1719,South,Small Business
+C1720,West,Consumer
+C1721,South,Consumer
+C1722,South,Consumer
+C1723,West,Consumer
+C1724,West,Consumer
+C1725,South ,Consumer
+C1726,South,Consumer
+C1727,West,Consumer
+C1728,East,Consumer
+C1729,West,Consumer
+C1730,East,Consumer
+C1731,North,Consumer
+C1732,North,Consumer
+C1733,North,Consumer
+C1734,North,Consumer
+C1735,East,Small Business
+C1736,East,Consumer
+C1737,North,Consumer
+C1738,South,Consumer
+C1739,North,Consumer
+C1740,North,Consumer
+C1741,West,Consumer
+C1742,South,Small Business
+C1743,North,Small Business
+C1744,East,Consumer
+C1745,North,Consumer
+C1746,East,Consumer
+C1747,East,Small Business
+C1748,South,Consumer
+C1749,South,Small Business
+C1750,South,Consumer
+C1751,North,Consumer
+C1752,West,Consumer
+C1753,East,Consumer
+C1754,North,Small Business
+C1755,North,Consumer
+C1756,South,Consumer
+C1757,East,Consumer
+C1758,North,Consumer
+C1759,North,Consumer
+C1760,South,Consumer
+C1761,West,Consumer
+C1762,West,Consumer
+C1763,North,Consumer
+C1764,North,Consumer
+C1765,South,Consumer
+C1766,West,Small Business
+C1767,South,Consumer
+C1768,South ,Consumer
+C1769,North,Consumer
+C1770,South,Small Business
+C1771,North,Consumer
+C1772,South,Consumer
+C1773,South,Consumer
+C1774,West,Consumer
+C1775,East,Consumer
+C1776,South,Consumer
+C1777,East,Consumer
+C1778,West,Consumer
+C1779,East,Consumer
+C1780,West,Consumer
+C1781,South,Consumer
+C1782,West,Small Business
+C1783,North,Consumer
+C1784,North,Consumer
+C1785,North,Consumer
+C1786,East,Consumer
+C1787,East,Consumer
+C1788,North,Consumer
+C1789,South,Consumer
+C1790,North,Consumer
+C1791,West,Small Business
+C1792,West,Consumer
+C1793,South,Consumer
+C1794,South,Consumer
+C1795,South,Consumer
+C1796,West,Consumer
+C1797,East,Consumer
+C1798,North,Consumer
+C1799,North,Consumer
+C1800,West,Consumer
+C1801,South,Consumer
+C1802,North,Consumer
+C1803,South,Consumer
+C1804,West,Consumer
+C1805,South,Consumer
+C1806,NORTH,Consumer
+C1807,West,Consumer
+C1808,North,Consumer
+C1809,South,Consumer
+C1810,East,Consumer
+C1811,East,Consumer
+C1812,South,Consumer
+C1813,North,Consumer
+C1814,East,Consumer
+C1815,East,Consumer
+C1816,North,Consumer
+C1817,East,Consumer
+C1818,South,Consumer
+C1819,South,Consumer
+C1820,NORTH,Consumer
+C1821,West,Consumer
+C1822,East,Consumer
+C1823,North,Consumer
+C1824,North,Consumer
+C1825,West,Small Business
+C1826,South,Consumer
+C1827,North,Consumer
+C1828,South,Consumer
+C1829,East ,Consumer
+C1830,South,Small Business
+C1831,East,Small Business
+C1832,North,Consumer
+C1833,East,Consumer
+C1834,South,Consumer
+C1835,West,Consumer
+C1836,West,Consumer
+C1837,North,Consumer
+C1838,North,Consumer
+C1839,South,Consumer
+C1840,East,Consumer
+C1841,North,Small Business
+C1842,North,Consumer
+C1843,East,Small Business
+C1844,South,Consumer
+C1845,North,Consumer
+C1846,West,Consumer
+C1847,North,Consumer
+C1848,East,Consumer
+C1849,East,Consumer
+C1850,South,Consumer
+C1851,East,Consumer
+C1852,North,Consumer
+C1853,West,Small Business
+C1854,East,Consumer
+C1854,East,Consumer
+C1855,South,Consumer
+C1856,South,Consumer
+C1857,West,Consumer
+C1858,North,Small Business
+C1859,North,Consumer
+C1860,east,Small Business
+C1861,West,Consumer
+C1862,West,Small Business
+C1863,South,Consumer
+C1864,West ,Consumer
+C1865,East,Consumer
+C1866,North,Consumer
+C1867,South,Consumer
+C1868,North,Consumer
+C1869,South,Consumer
+C1870,North,Small Business
+C1871,South,Consumer
+C1872,North,Consumer
+C1873,West,Consumer
+C1874,East,Consumer
+C1875,East,Consumer
+C1876,North,Consumer
+C1877,East,Consumer
+C1878,West,Consumer
+C1879,South,Consumer
+C1880,North,Consumer
+C1881,South,Consumer
+C1882,South,Consumer
+C1883,East,Consumer
+C1884,West,Small Business
+C1885,South,Consumer
+C1886,West,Consumer
+C1887,East,Consumer
+C1888,North,Small Business
+C1889,West,Consumer
+C1890,East,Consumer
+C1891,South,Consumer
+C1892,North,Consumer
+C1893,North,Consumer
+C1894,North,Consumer
+C1895,West,Consumer
+C1896,East,Consumer
+C1897,South,Consumer
+C1898,South,Consumer
+C1899,North,Consumer
+C1900,East ,Consumer
+C1901,WEST,Consumer
+C1902,North,Consumer
+C1903,East,Consumer
+C1904,West,Consumer
+C1905,South,Consumer
+C1906,South,Small Business
+C1907,South,Consumer
+C1908,East,Consumer
+C1909,East,Small Business
+C1910,North,Consumer
+C1911,South,Consumer
+C1912,North,Consumer
+C1913,South,Consumer
+C1914,North,Consumer
+C1915,East,Consumer
+C1916,North,Consumer
+C1917,East,Consumer
+C1918,West,Consumer
+C1919,South,Consumer
+C1920,South,Consumer
+C1921,South,Consumer
+C1922,South,Consumer
+C1923,West,Consumer
+C1924,East,Consumer
+C1925,North,Consumer
+C1926,East,Consumer
+C1927,West,Consumer
+C1928,East,Consumer
+C1929,South,Consumer
+C1930,South,Consumer
+C1931,South,Consumer
+C1932,North,Consumer
+C1933,West,Consumer
+C1934,North,Consumer
+C1935,South,Consumer
+C1936,West,Consumer
+C1937,South,Consumer
+C1938,West,Consumer
+C1939,EAST,Consumer
+C1940,South,Consumer
+C1941,West,Consumer
+C1942,South,Consumer
+C1943,East,Consumer
+C1944,South,Consumer
+C1945,West,Consumer
+C1946,West,Consumer
+C1947,South,Consumer
+C1948,North,Consumer
+C1949,East,Consumer
+C1950,East,Consumer
+C1951,SOUTH,Consumer
+C1952,North,Consumer
+C1953,East,Consumer
+C1954,North,Consumer
+C1955,West,Consumer
+C1956,West,Consumer
+C1957,North,Consumer
+C1958,South,Consumer
+C1959,North,Small Business
+C1960,South,Consumer
+C1961,West,Consumer
+C1962,North,Consumer
+C1963,South,Small Business
+C1964,North,Small Business
+C1965,South,Consumer
+C1966,West,Consumer
+C1967,North,Consumer
+C1968,East,Consumer
+C1969,East,Consumer
+C1970,North,Small Business
+C1971,North,Consumer
+C1972,South,Consumer
+C1973,East,Consumer
+C1974,East,Small Business
+C1975,South,Consumer
+C1976,North,Consumer
+C1977,East,Consumer
+C1978,West,Consumer
+C1979,South,Small Business
+C1980,South,Consumer
+C1981,West,Consumer
+C1982,South,Small Business
+C1983,East,Consumer
+C1984,South,Consumer
+C1985,North,Consumer
+C1986,East,Consumer
+C1986,East,Consumer
+C1987,West,Consumer
+C1988,North,Consumer
+C1989,West,Consumer
+C1990,North,Consumer
+C1991,South,Consumer
+C1992,East,Consumer
+C1993,North,Consumer
+C1994,East,Small Business
+C1995,South,Consumer
+C1996,south,Consumer
+C1997,East,Consumer
+C1998,West,Consumer
+C1999,West,Consumer
+C2000,North,Consumer
+C2001,East,Consumer
+C2002,South,Consumer
+C2003,South,Consumer
+C2004,South,Consumer
+C2005,East,Consumer
+C2006,East,Consumer
+C2007,West,Small Business
+C2008,North,Consumer
+C2009,south,Consumer
+C2010,North,Small Business
+C2011,North,Consumer
+C2012,West,Consumer
+C2013,West,Consumer
+C2014,West,Consumer
+C2015,South,Small Business
+C2016,North,Consumer
+C2017,East,Consumer
+C2018,West,Consumer
+C2019,East,Consumer
+C2020,West,Small Business
+C2021,East,Consumer
+C2022,West,Consumer
+C2023,South,Consumer
+C2024,South,Consumer
+C2025,South,Small Business
+C2026,South,Consumer
+C2027,east,Consumer
+C2028,South,Consumer
+C2029,South,Consumer
+C2030,South,Consumer
+C2031,South,Small Business
+C2032,South,Consumer
+C2033,North ,Consumer
+C2034,South,Consumer
+C2035,North,Consumer
+C2036,South,Consumer
+C2037,North,Consumer
+C2038,East,Consumer
+C2039,South,Small Business
+C2040,South,Consumer
+C2041,West,Consumer
+C2042,North,Consumer
+C2043,South,Consumer
+C2044,West,Consumer
+C2045,North,Small Business
+C2046,North,Consumer
+C2047,North,Consumer
+C2048,South,Consumer
+C2049,North,Consumer
+C2050,South,Consumer
+C2051,East,Consumer
+C2052,West,Consumer
+C2053,West,Consumer
+C2054,West,Small Business
+C2055,East,Consumer
+C2056,South,Consumer
+C2057,East,Consumer
+C2058,South,Consumer
+C2059,South,Consumer
+C2060,East,Consumer
+C2061,South,Consumer
+C2062,North,Small Business
+C2063,South,Consumer
+C2064,North,Consumer
+C2065,East,Consumer
+C2066,South,Consumer
+C2067,East,Consumer
+C2068,North,Small Business
+C2069,East,Consumer
+C2070,West,Consumer
+C2071,East,Consumer
+C2072,South,Consumer
+C2073,West,Consumer
+C2074,East,Small Business
+C2075,East,Consumer
+C2076,South,Consumer
+C2077,South,Consumer
+C2078,West,Consumer
+C2079,South,Consumer
+C2080,North,Consumer
+C2081,South,Consumer
+C2082,East,Consumer
+C2083,South,Small Business
+C2084,West,Consumer
+C2085,South,Consumer
+C2086,North,Consumer
+C2087,North,Consumer
+C2088,North,Consumer
+C2089,West,Consumer
+C2090,North,Small Business
+C2091,North,Consumer
+C2092,South,Consumer
+C2093,South,Consumer
+C2094,North,Consumer
+C2095,South,Consumer
+C2096,North,Small Business
+C2097,West,Consumer
+C2098,North,Consumer
+C2099,North,Consumer
+C2100,East,Consumer
+C2101,East,Small Business
+C2102,North ,Consumer
+C2103,North,Consumer
+C2104,South,Consumer
+C2105,South,Consumer
+C2106,North,Small Business
+C2107,North,Consumer
+C2108,West,Consumer
+C2109,South,Consumer
+C2110,South,Consumer
+C2111,North,Consumer
+C2112,West,Consumer
+C2113,West,Consumer
+C2114,South,Consumer
+C2115,East,Consumer
+C2116,South,Consumer
+C2117,North,Consumer
+C2118,South,Consumer
+C2119,South,Consumer
+C2120,North,Consumer
+C2121,South,Consumer
+C2122,WEST,Consumer
+C2123,South,Consumer
+C2124,East,Consumer
+C2125,South,Consumer
+C2126,West,Consumer
+C2127,South,Consumer
+C2128,South,Consumer
+C2129,North,Consumer
+C2130,South,Consumer
+C2131,West,Consumer
+C2132,East,Consumer
+C2133,West,Small Business
+C2134,South,Consumer
+C2135,North,Consumer
+C2136,South,Consumer
+C2137,East,Consumer
+C2138,East,Consumer
+C2139,North,Consumer
+C2140,South,Consumer
+C2141,North,Consumer
+C2142,North,Consumer
+C2143,South,Consumer
+C2144,West,Consumer
+C2145,West,Consumer
+C2146,East,Consumer
+C2147,East ,Consumer
+C2148,West,Consumer
+C2149,South,Consumer
+C2150,South,Consumer
+C2151,North,Consumer
+C2152,West,Consumer
+C2153,South,Consumer
+C2154,South,Consumer
+C2155,East,Consumer
+C2156,South,Consumer
+C2157,South,Small Business
+C2158,North,Consumer
+C2159,South,Consumer
+C2160,North,Consumer
+C2161,West,Consumer
+C2162,West,Consumer
+C2163,North,Small Business
+C2164,South,Consumer
+C2165,South,Consumer
+C2166,south,Consumer
+C2167,West,Consumer
+C2168,South,Consumer
+C2169,south,Small Business
+C2170,South,Consumer
+C2171,South,Consumer
+C2172,North,Consumer
+C2173,South,Consumer
+C2174,South,Consumer
+C2175,North,Consumer
+C2176,West,Consumer
+C2177,South,Consumer
+C2178,North,Consumer
+C2179,North,Consumer
+C2180,North,Small Business
+C2181,West,Consumer
+C2182,East,Consumer
+C2183,North,Consumer
+C2184,South,Consumer
+C2185,South,Small Business
+C2186,West,Consumer
+C2187,East,Small Business
+C2188,North,Consumer
+C2189,North,Consumer
+C2190,West,Small Business
+C2191,North,Consumer
+C2192,East,Consumer
+C2193,South,Consumer
+C2194,East,Consumer
+C2195,South,Consumer
+C2196,North,Consumer
+C2197,North,Consumer
+C2198,South,Consumer
+C2199,South,Consumer
+C2200,East,Consumer
+C2201,South,Consumer
+C2202,West,Consumer
+C2203,East,Consumer
+C2204,South,Consumer
+C2205,East,Consumer
+C2206,South,Small Business
+C2207,South,Small Business
+C2208,South,Consumer
+C2209,North,Consumer
+C2210,South,Consumer
+C2211,South,Consumer
+C2212,East,Consumer
+C2213,North,Consumer
+C2214,West,Consumer
+C2215,South,Small Business
+C2216,West,Small Business
+C2217,North,Consumer
+C2218,North,Consumer
+C2219,West,Consumer
+C2220,South,Small Business
+C2221,North,Consumer
+C2222,North,Small Business
+C2223,West,Consumer
+C2224,South,Consumer
+C2225,West,Consumer
+C2226,North,Consumer
+C2227,north,Consumer
+C2228,North,Consumer
+C2229,North,Small Business
+C2230,West,Consumer
+C2231,West,Consumer
+C2232,East,Consumer
+C2233,South,Consumer
+C2234,South,Consumer
+C2235,South,Consumer
+C2236,South,Consumer
+C2237,East,Consumer
+C2238,South,Consumer
+C2239,South,Small Business
+C2240,North,Consumer
+C2241,North,Consumer
+C2242,South,Consumer
+C2243,South,Consumer
+C2244,South,Consumer
+C2245,East,Consumer
+C2246,West ,Consumer
+C2247,South,Consumer
+C2248,South,Consumer
+C2249,North,Small Business
+C2250,West,Consumer
+C2251,East,Small Business
+C2252,North,Consumer
+C2253,North,Small Business
+C2254,East,Consumer
+C2255,West,Consumer
+C2256,South,Consumer
+C2257,East,Consumer
+C2258,West,Consumer
+C2259,South,Consumer
+C2260,South,Consumer
+C2261,West,Consumer
+C2262,North,Consumer
+C2263,West,Consumer
+C2264,East,Consumer
+C2265,South,Consumer
+C2266,West,Consumer
+C2267,South,Consumer
+C2268,South,Small Business
+C2269,North,Consumer
+C2270,West,Consumer
+C2271,South,Consumer
+C2272,West,Consumer
+C2273,North,Consumer
+C2274,West,Small Business
+C2275,East,Consumer
+C2276,South,Consumer
+C2277,North,Consumer
+C2278,North,Consumer
+C2279,South,Consumer
+C2280,North,Consumer
+C2281,South,Consumer
+C2282,West,Consumer
+C2283,South,Consumer
+C2284,West,Consumer
+C2285,North,Consumer
+C2286,West,Consumer
+C2287,South,Consumer
+C2287,South,Consumer
+C2288,South,Consumer
+C2289,East,Consumer
+C2290,North,Consumer
+C2291,North,Small Business
+C2292,South,Consumer
+C2293,West,Consumer
+C2294,North,Consumer
+C2295,East,Consumer
+C2296,East,Consumer
+C2297,South,Consumer
+C2298,West,Consumer
+C2299,North,Consumer
+C2300,West,Consumer
+C2301,North,Consumer
+C2302,North,Consumer
+C2303,South,Consumer
+C2304,South,Consumer
+C2305,West,Small Business
+C2306,West,Consumer
+C2307,East,Consumer
+C2308,North,Consumer
+C2309,East,Consumer
+C2310,North,Small Business
+C2311,West,Consumer
+C2312,North,Consumer
+C2313,North,Consumer
+C2314,North,Consumer
+C2315,South,Consumer
+C2316,West,Small Business
+C2317,South,Consumer
+C2318,West,Small Business
+C2319,South,Consumer
+C2320,South,Consumer
+C2321,East,Small Business
+C2322,South,Small Business
+C2323,South,Consumer
+C2324,EAST,Consumer
+C2325,West,Consumer
+C2326,North,Small Business
+C2327,South,Consumer
+C2328,East,Consumer
+C2329,East,Consumer
+C2330,East,Consumer
+C2331,South,Consumer
+C2332,South,Consumer
+C2333,West,Consumer
+C2334,North,Consumer
+C2335,NORTH,Consumer
+C2336,East,Consumer
+C2337,South,Consumer
+C2338,West,Consumer
+C2339,East,Consumer
+C2340,South,Consumer
+C2341,West,Consumer
+C2342,South,Consumer
+C2343,East,Consumer
+C2344,South,Consumer
+C2345,South,Consumer
+C2346,North,Consumer
+C2347,South,Consumer
+C2348,South,Consumer
+C2349,West,Small Business
+C2350,South,Consumer
+C2351,North,Consumer
+C2352,East,Small Business
+C2353,North,Consumer
+C2354,North,Small Business
+C2355,North,Consumer
+C2356,West,Consumer
+C2357,West,Consumer
+C2358,East,Consumer
+C2359,North,Consumer
+C2360,North,Consumer
+C2361,East,Consumer
+C2362,South,Consumer
+C2363,North,Consumer
+C2364,West,Small Business
+C2365,North,Consumer
+C2366,East,Consumer
+C2367,South,Consumer
+C2368,North,Small Business
+C2369,West,Consumer
+C2370,West,Consumer
+C2371,South,Consumer
+C2372,West,Small Business
+C2373,East,Small Business
+C2374,East,Consumer
+C2375,south,Consumer
+C2376,South,Consumer
+C2377,South,Consumer
+C2378,North,Consumer
+C2379,west,Consumer
+C2380,North,Consumer
+C2381,East,Consumer
+C2382,North,Consumer
+C2383,East,Small Business
+C2384,East,Consumer
+C2385,West,Consumer
+C2386,North,Small Business
+C2387,North,Consumer
+C2388,East,Consumer
+C2389,South,Consumer
+C2390,South,Consumer
+C2391,East,Consumer
+C2392,South,Consumer
+C2393,West,Small Business
+C2394,South,Consumer
+C2395,East,Small Business
+C2396,South,Consumer
+C2397,North,Consumer
+C2398,North,Consumer
+C2399,East,Consumer
+C2400,West,Consumer
+C2401,East,Consumer
+C2402,South,Consumer
+C2403,North,Small Business
+C2404,East,Consumer
+C2405,North,Consumer
+C2406,West,Consumer
+C2407,East,Small Business
+C2408,East,Consumer
+C2409,West,Consumer
+C2410,South,Small Business
+C2411,North,Consumer
+C2412,South,Consumer
+C2413,East,Consumer
+C2414,South,Consumer
+C2415,East,Consumer
+C2416,West,Consumer
+C2417,North,Consumer
+C2418,South,Consumer
+C2419,North,Consumer
+C2420,South,Small Business
+C2421,North ,Consumer
+C2422,south,Consumer
+C2423,East,Consumer
+C2424,West,Small Business
+C2425,South,Consumer
+C2426,East,Consumer
+C2427,North,Consumer
+C2428,West,Consumer
+C2429,North,Small Business
+C2430,East,Consumer
+C2431,West,Consumer
+C2432,North,Small Business
+C2433,South,Consumer
+C2434,East,Consumer
+C2435,North,Consumer
+C2436,South,Small Business
+C2437,South,Consumer
+C2438,North,Consumer
+C2439,West,Small Business
+C2440,East,Consumer
+C2441,South,Consumer
+C2442,West,Consumer
+C2443,South,Consumer
+C2444,South,Consumer
+C2445,West,Consumer
+C2446,East,Consumer
+C2447,East,Consumer
+C2448,West,Consumer
+C2449,WEST,Consumer
+C2450,North,Consumer
+C2451,North,Consumer
+C2452,South,Consumer
+C2453,West,Consumer
+C2454,East,Consumer
+C2455,North,Consumer
+C2456,South,Consumer
+C2457,North,Consumer
+C2458,East,Consumer
+C2459,South,Small Business
+C2460,West,Consumer
+C2461,South,Consumer
+C2462,North,Consumer
+C2463,WEST,Consumer
+C2464,South,Consumer
+C2465,South,Consumer
+C2466,West,Small Business
+C2467,South,Consumer
+C2468,West,Consumer
+C2469,East,Consumer
+C2470,South,Consumer
+C2471,north,Small Business
+C2472,South,Consumer
+C2473,NORTH,Consumer
+C2474,South,Small Business
+C2475,East,Consumer
+C2476,East,Consumer
+C2477,North,Consumer
+C2478,East,Consumer
+C2479,West,Consumer
+C2480,North,Consumer
+C2481,West,Consumer
+C2482,West,Consumer
+C2483,South,Small Business
+C2484,East,Consumer
+C2485,North,Consumer
+C2486,East,Consumer
+C2487,West,Consumer
+C2488,East,Consumer
+C2489,South,Small Business
+C2490,West,Consumer
+C2491,East,Small Business
+C2492,South,Consumer
+C2493,South,Consumer
+C2494,West,Consumer
+C2495,South,Consumer
+C2496,East,Consumer
+C2497,East,Consumer
+C2498,South,Consumer
+C2499,West,Consumer
+C2500,South,Consumer
+C2501,North,Consumer
+C2502,East,Consumer
+C2503,South,Consumer
+C2504,East,Consumer
+C2505,north,Small Business
+C2506,North,Consumer
+C2507,North,Consumer
+C2508,South,Consumer
+C2509,South,Small Business
+C2510,North,Consumer
+C2511,East,Consumer
+C2512,South,Consumer
+C2513,North,Consumer
+C2514,South,Consumer
+C2515,North,Consumer
+C2516,South,Consumer
+C2517,South,Consumer
+C2518,East,Consumer
+C2519,South,Consumer
+C2520,North,Consumer
+C2521,East,Consumer
+C2522,North,Consumer
+C2523,South,Consumer
+C2524,East,Consumer
+C2525,North,Consumer
+C2526,West,Consumer
+C2527,North,Small Business
+C2528,East,Consumer
+C2529,West,Consumer
+C2530,north,Consumer
+C2531,West,Consumer
+C2532,South,Consumer
+C2533,West,Consumer
+C2534,West,Consumer
+C2535,North,Consumer
+C2536,North,Consumer
+C2537,North,Consumer
+C2538,North,Consumer
+C2539,North,Small Business
+C2540,East,Small Business
+C2541,West,Consumer
+C2542,South,Consumer
+C2543,West,Consumer
+C2544,East,Consumer
+C2545,South,Consumer
+C2546,South,Consumer
+C2547,South,Consumer
+C2548,South,Consumer
+C2549,West,Consumer
+C2550,North,Consumer
+C2551,East,Consumer
+C2552,South,Consumer
+C2553,North,Consumer
+C2554,South,Consumer
+C2555,South,Consumer
+C2556,East,Consumer
+C2557,South,Consumer
+C2558,South,Consumer
+C2559,South,Consumer
+C2560,West,Consumer
+C2561,North,Consumer
+C2562,East,Consumer
+C2563,South,Consumer
+C2564,North,Consumer
+C2565,South,Consumer
+C2566,East,Small Business
+C2567,West,Consumer
+C2568,South,Consumer
+C2569,South,Small Business
+C2570,East,Consumer
+C2571,South,Consumer
+C2572,South,Consumer
+C2573,South,Small Business
+C2574,West,Consumer
+C2575,North,Small Business
+C2576,North,Consumer
+C2577,South,Consumer
+C2578,East,Consumer
+C2579,South,Consumer
+C2580,West,Consumer
+C2581,South,Consumer
+C2582,South,Consumer
+C2583,West,Consumer
+C2584,West,Consumer
+C2585,West,Consumer
+C2586,SOUTH,Consumer
+C2587,North,Consumer
+C2588,North,Consumer
+C2589,North,Consumer
+C2590,West ,Consumer
+C2591,East,Consumer
+C2592,North,Consumer
+C2593,East,Consumer
+C2594,West,Consumer
+C2595,North,Consumer
+C2596,South,Consumer
+C2597,East,Small Business
+C2598,North,Consumer
+C2599,West,Small Business
+C2600,North,Consumer
+C2601,South,Consumer
+C2602,South,Consumer
+C2603,North,Consumer
+C2604,East,Consumer
+C2605,South,Consumer
+C2606,South,Consumer
+C2607,South,Small Business
+C2608,North,Small Business
+C2609,East,Small Business
+C2610,North,Consumer
+C2611,West,Small Business
+C2612,North,Consumer
+C2613,North,Consumer
+C2614,South,Consumer
+C2615,East,Consumer
+C2616,South,Consumer
+C2617,West,Small Business
+C2618,North,Consumer
+C2619,South,Consumer
+C2620,South,Consumer
+C2621,South,Consumer
+C2622,EAST,Consumer
+C2623,East,Consumer
+C2624,South,Consumer
+C2625,north,Consumer
+C2626,North,Consumer
+C2627,North,Consumer
+C2628,West,Consumer
+C2629,West,Consumer
+C2630,West,Consumer
+C2631,East,Consumer
+C2632,East,Consumer
+C2633,North,Consumer
+C2634,West,Consumer
+C2635,South,Consumer
+C2636,South,Consumer
+C2637,South,Consumer
+C2638,West,Consumer
+C2639,North,Consumer
+C2640,South,Consumer
+C2641,North,Consumer
+C2642,East,Consumer
+C2643,West,Consumer
+C2644,East,Consumer
+C2645,East,Consumer
+C2645,East,Consumer
+C2646,South,Consumer
+C2647,West,Small Business
+C2648,East,Consumer
+C2649,North,Consumer
+C2650,East,Consumer
+C2651,West,Consumer
+C2652,South,Consumer
+C2653,West,Consumer
+C2654,South,Consumer
+C2655,West,Consumer
+C2656,East,Consumer
+C2657,South,Consumer
+C2658,North,Small Business
+C2659,North,Consumer
+C2660,East,Consumer
+C2661,West,Consumer
+C2662,North,Consumer
+C2663,North,Small Business
+C2664,South,Consumer
+C2665,East,Consumer
+C2666,West,Consumer
+C2667,West,Small Business
+C2668,South,Consumer
+C2669,NORTH,Consumer
+C2670,South,Consumer
+C2671,East,Consumer
+C2672,South,Consumer
+C2673,East,Small Business
+C2674,South,Consumer
+C2675,North,Consumer
+C2676,South,Consumer
+C2677,West,Consumer
+C2678,West ,Consumer
+C2679,North,Consumer
+C2680,West,Small Business
+C2681,West,Small Business
+C2682,South,Consumer
+C2683,North,Small Business
+C2684,West,Small Business
+C2685,West,Small Business
+C2686,West,Consumer
+C2687,North,Small Business
+C2688,South,Consumer
+C2689,North,Consumer
+C2690,East,Consumer
+C2691,North,Small Business
+C2692,East,Small Business
+C2693,West,Consumer
+C2694,East,Small Business
+C2695,North,Consumer
+C2696,South,Consumer
+C2697,South,Consumer
+C2698,EAST,Consumer
+C2699,North,Consumer
+C2700,South,Consumer
+C2701,South,Consumer
+C2702,North,Consumer
+C2703,North,Consumer
+C2704,East,Consumer
+C2705,East,Small Business
+C2706,South,Consumer
+C2707,West,Consumer
+C2708,West,Consumer
+C2709,South,Consumer
+C2710,South,Consumer
+C2711,South,Consumer
+C2712,West,Consumer
+C2713,North,Consumer
+C2714,South,Consumer
+C2715,North,Consumer
+C2716,South,Small Business
+C2717,West,Consumer
+C2718,South,Consumer
+C2719,South,Consumer
+C2720,North,Consumer
+C2721,East,Consumer
+C2722,East,Consumer
+C2723,East,Consumer
+C2724,North,Consumer
+C2725,South,Consumer
+C2726,North,Consumer
+C2727,West,Consumer
+C2728,North,Small Business
+C2729,South,Small Business
+C2730,North,Small Business
+C2731,North,Consumer
+C2732,North,Consumer
+C2733,South,Consumer
+C2734,South,Consumer
+C2735,west,Consumer
+C2736,West,Consumer
+C2737,South,Consumer
+C2738,East,Small Business
+C2739,South,Consumer
+C2740,North,Consumer
+C2741,West,Consumer
+C2742,North,Consumer
+C2743,East,Consumer
+C2744,West,Consumer
+C2745,South,Consumer
+C2746,North,Consumer
+C2747,North,Consumer
+C2748,North,Small Business
+C2749,East,Consumer
+C2750,North,Consumer
+C2751,South,Consumer
+C2752,South,Consumer
+C2753,West,Consumer
+C2754,South,Consumer
+C2755,South,Consumer
+C2756,East,Consumer
+C2757,East ,Consumer
+C2758,East,Small Business
+C2759,West,Consumer
+C2760,South,Consumer
+C2761,North,Consumer
+C2762,South,Small Business
+C2763,South,Small Business
+C2764,East,Consumer
+C2765,East,Consumer
+C2766,East,Consumer
+C2767,South,Consumer
+C2768,South,Consumer
+C2769,East,Consumer
+C2770,South ,Consumer
+C2771,North,Consumer
+C2772,South,Consumer
+C2773,East,Consumer
+C2774,South,Consumer
+C2775,North,Consumer
+C2776,North,Small Business
+C2777,East,Consumer
+C2778,East,Small Business
+C2779,South,Consumer
+C2780,west,Small Business
+C2781,West,Consumer
+C2782,East,Consumer
+C2783,East,Consumer
+C2784,South,Consumer
+C2785,South,Consumer
+C2786,East,Small Business
+C2787,West,Consumer
+C2788,South,Consumer
+C2789,East,Consumer
+C2790,South,Consumer
+C2791,East,Small Business
+C2792,West,Consumer
+C2793,West,Small Business
+C2794,East,Consumer
+C2795,South,Small Business
+C2796,West,Consumer
+C2797,South,Consumer
+C2798,North,Consumer
+C2799,North,Consumer
+C2800,East,Small Business
+C2801,East,Consumer
+C2802,south,Consumer
+C2803,North,Consumer
+C2804,West,Consumer
+C2805,South,Consumer
+C2806,West,Consumer
+C2807,South,Consumer
+C2808,North,Consumer
+C2809,South,Consumer
+C2810,South,Consumer
+C2811,West,Consumer
+C2812,South,Small Business
+C2813,West,Consumer
+C2814,South,Consumer
+C2815,North,Consumer
+C2816,East,Consumer
+C2817,North,Consumer
+C2818,West,Consumer
+C2819,North,Consumer
+C2820,East,Consumer
+C2821,South ,Small Business
+C2822,East,Consumer
+C2823,North,Consumer
+C2824,South,Consumer
+C2825,South,Consumer
+C2826,North,Small Business
+C2827,West,Consumer
+C2828,East,Consumer
+C2829,South,Small Business
+C2830,West,Consumer
+C2831,South,Consumer
+C2832,South,Consumer
+C2833,North,Consumer
+C2834,West,Consumer
+C2835,South,Consumer
+C2836,North,Consumer
+C2837,East,Consumer
+C2838,South,Small Business
+C2839,North,Consumer
+C2840,East,Consumer
+C2841,East,Consumer
+C2842,South,Consumer
+C2843,South,Small Business
+C2844,South,Consumer
+C2845,South,Consumer
+C2846,North,Consumer
+C2847,South,Consumer
+C2848,South,Consumer
+C2849,South,Consumer
+C2850,South,Consumer
+C2851,North,Consumer
+C2852,East,Consumer
+C2853,North,Consumer
+C2854,South,Consumer
+C2855,West,Consumer
+C2856,South,Consumer
+C2857,East,Consumer
+C2858,North,Consumer
+C2859,North,Consumer
+C2860,West,Consumer
+C2861,North,Consumer
+C2862,East,Consumer
+C2863,East,Small Business
+C2864,East,Consumer
+C2864,East,Consumer
+C2865,South,Consumer
+C2866,North,Small Business
+C2867,South,Small Business
+C2868,East,Consumer
+C2869,South,Small Business
+C2870,South,Consumer
+C2871,East,Consumer
+C2872,NORTH,Consumer
+C2873,West,Consumer
+C2874,South,Consumer
+C2875,North,Consumer
+C2876,South,Consumer
+C2877,East,Consumer
+C2878,South,Consumer
+C2879,South,Small Business
+C2880,South,Consumer
+C2881,North,Consumer
+C2882,North,Consumer
+C2883,North,Small Business
+C2884,North,Consumer
+C2885,South,Consumer
+C2886,West,Consumer
+C2887,South,Consumer
+C2888,North,Consumer
+C2889,East,Consumer
+C2890,North,Consumer
+C2891,EAST,Consumer
+C2892,South,Consumer
+C2893,North,Consumer
+C2894,East,Consumer
+C2895,North,Consumer
+C2896,East,Consumer
+C2897,West,Consumer
+C2898,South,Consumer
+C2899,North,Consumer
+C2900,South,Consumer
+C2901,North,Consumer
+C2902,South,Consumer
+C2903,North,Consumer
+C2904,North,Consumer
+C2905,North,Consumer
+C2906,East,Consumer
+C2907,South,Consumer
+C2908,East,Consumer
+C2909,North,Consumer
+C2910,East,Small Business
+C2911,South,Consumer
+C2912,West,Consumer
+C2913,South,Consumer
+C2914,South,Consumer
+C2915,East,Consumer
+C2916,South,Small Business
+C2917,South,Consumer
+C2918,North,Consumer
+C2919,West,Consumer
+C2920,North,Small Business
+C2921,West,Consumer
+C2922,SOUTH,Consumer
+C2923,South,Consumer
+C2924,North,Consumer
+C2925,North,Consumer
+C2926,North,Consumer
+C2927,North,Consumer
+C2928,East,Consumer
+C2929,SOUTH,Consumer
+C2930,West,Consumer
+C2931,West,Consumer
+C2932,North,Consumer
+C2933,East,Consumer
+C2934,North,Small Business
+C2935,North,Consumer
+C2936,East,Consumer
+C2937,North,Consumer
+C2938,East,Consumer
+C2938,East,Consumer
+C2939,South,Consumer
+C2940,West,Consumer
+C2941,South,Consumer
+C2942,West,Consumer
+C2943,West,Consumer
+C2944,South,Small Business
+C2945,South,Consumer
+C2946,East,Consumer
+C2947,South,Small Business
+C2948,South,Consumer
+C2949,North,Consumer
+C2950,South,Consumer
+C2951,North,Consumer
+C2952,South,Consumer
+C2953,West,Consumer
+C2954,West,Consumer
+C2955,West,Consumer
+C2956,North,Consumer
+C2957,North,Consumer
+C2958,South,Consumer
+C2959,West,Consumer
+C2960,East,Consumer
+C2961,North,Consumer
+C2962,East,Consumer
+C2963,North,Consumer
+C2964,North,Small Business
+C2965,East,Consumer
+C2966,South,Consumer
+C2967,West,Small Business
+C2968,West,Consumer
+C2969,North,Consumer
+C2970,East,Consumer
+C2971,South ,Small Business
+C2972,West,Consumer
+C2973,East,Consumer
+C2974,South,Consumer
+C2975,east,Small Business
+C2976,South,Consumer
+C2977,North,Consumer
+C2978,West,Consumer
+C2979,South,Consumer
+C2980,West,Consumer
+C2981,West,Consumer
+C2982,North,Consumer
+C2983,West,Consumer
+C2984,South,Consumer
+C2985,East,Consumer
+C2986,South,Consumer
+C2987,South,Small Business
+C2988,North,Consumer
+C2989,West,Consumer
+C2990,West,Consumer
+C2991,West,Consumer
+C2992,East,Consumer
+C2993,West,Consumer
+C2994,South,Small Business
+C2995,East,Consumer
+C2996,West,Consumer
+C2997,South,Consumer
+C2998,North,Consumer
+C2999,East,Consumer
+C3000,North,Consumer
+C3001,North,Consumer
+C3002,East,Consumer
+C3003,North,Consumer
+C3004,West,Consumer
+C3005,North,Consumer
+C3006,South,Consumer
+C3007,North,Consumer
+C3008,South,Small Business
+C3009,North,Consumer
+C3010,West,Consumer
+C3011,West,Consumer
+C3012,South,Small Business
+C3013,South,Consumer
+C3014,East,Consumer
+C3015,West,Small Business
+C3016,West,Consumer
+C3017,South,Consumer
+C3018,West,Consumer
+C3019,East,Small Business
+C3020,West,Consumer
+C3021,South,Consumer
+C3022,East,Consumer
+C3023,East,Consumer
+C3024,South,Consumer
+C3025,South,Consumer
+C3026,South,Consumer
+C3027,North,Consumer
+C3027,North,Consumer
+C3028,East,Consumer
+C3029,North,Consumer
+C3030,North,Consumer
+C3031,South,Consumer
+C3032,South,Consumer
+C3033,West,Small Business
+C3034,North,Consumer
+C3034,North,Consumer
+C3035,East,Small Business
+C3036,North,Consumer
+C3037,West,Consumer
+C3038,West,Consumer
+C3039,East ,Consumer
+C3040,West,Consumer
+C3041,North,Consumer
+C3042,North,Consumer
+C3043,North,Consumer
+C3044,South,Consumer
+C3045,North,Consumer
+C3046,South,Consumer
+C3047,West,Small Business
+C3048,South,Small Business
+C3049,South,Consumer
+C3050,West,Consumer
+C3051,West,Consumer
+C3052,East,Consumer
+C3053,West,Consumer
+C3054,South,Consumer
+C3055,East,Consumer
+C3056,East,Consumer
+C3057,South,Consumer
+C3058,East,Consumer
+C3059,South,Consumer
+C3060,East,Small Business
+C3061,South,Consumer
+C3062,South,Consumer
+C3063,West,Consumer
+C3064,South,Consumer
+C3065,North,Consumer
+C3066,East,Consumer
+C3067,South,Consumer
+C3068,East,Small Business
+C3069,East,Consumer
+C3070,South,Small Business
+C3071,North,Consumer
+C3072,South,Consumer
+C3073,East,Consumer
+C3074,South,Small Business
+C3075,West,Consumer
+C3076,South,Consumer
+C3077,South,Consumer
+C3078,West,Consumer
+C3079,North,Consumer
+C3080,North,Small Business
+C3081,South,Consumer
+C3082,East,Consumer
+C3083,West,Small Business
+C3084,East,Consumer
+C3085,South,Consumer
+C3086,South,Consumer
+C3087,North,Consumer
+C3088,West,Consumer
+C3089,North,Consumer
+C3090,East,Consumer
+C3091,East,Consumer
+C3092,South,Consumer
+C3093,South,Consumer
+C3094,South,Consumer
+C3095,East,Consumer
+C3096,North,Small Business
+C3097,east,Consumer
+C3098,North,Small Business
+C3099,East,Consumer
+C3100,North,Consumer
+C3101,North,Consumer
+C3102,east,Consumer
+C3103,North,Consumer
+C3104,South,Consumer
+C3105,South,Consumer
+C3106,East,Small Business
+C3107,South,Small Business
+C3108,West,Small Business
+C3109,South,Consumer
+C3110,South,Consumer
+C3111,West,Consumer
+C3112,East,Consumer
+C3113,East,Consumer
+C3114,South,Consumer
+C3115,East,Consumer
+C3116,North,Consumer
+C3117,East,Consumer
+C3118,West,Consumer
+C3119,West,Consumer
+C3120,East,Consumer
+C3121,East,Consumer
+C3122,West,Consumer
+C3123,North,Consumer
+C3124,West,Consumer
+C3125,West,Small Business
+C3126,East,Consumer
+C3127,East,Consumer
+C3128,East,Consumer
+C3129,East,Consumer
+C3130,North,Consumer
+C3131,East,Consumer
+C3132,North,Consumer
+C3133,North,Consumer
+C3134,East,Consumer
+C3135,North,Consumer
+C3136,West,Small Business
+C3137,West,Consumer
+C3138,South,Small Business
+C3139,East,Consumer
+C3140,South,Consumer
+C3141,West,Consumer
+C3142,South,Consumer
+C3143,West,Consumer
+C3143,West,Consumer
+C3144,West,Consumer
+C3145,West,Consumer
+C3146,East,Consumer
+C3147,East,Consumer
+C3148,West,Consumer
+C3149,North,Small Business
+C3150,South,Consumer
+C3151,South,Consumer
+C3152,East,Consumer
+C3153,South,Consumer
+C3154,West,Consumer
+C3155,East,Consumer
+C3156,East,Small Business
+C3157,East,Consumer
+C3158,East,Consumer
+C3159,South,Consumer
+C3160,south,Consumer
+C3161,East,Consumer
+C3162,East,Consumer
+C3163,South,Consumer
+C3164,North,Consumer
+C3165,North,Small Business
+C3166,East,Consumer
+C3167,East,Consumer
+C3168,East,Consumer
+C3169,South,Consumer
+C3170,NORTH,Consumer
+C3171,North,Consumer
+C3172,West,Consumer
+C3173,North,Consumer
+C3174,South,Consumer
+C3175,North,Consumer
+C3176,South,Consumer
+C3177,East,Consumer
+C3178,East,Consumer
+C3179,South,Consumer
+C3180,East,Consumer
+C3181,South,Consumer
+C3182,South,Consumer
+C3183,West,Consumer
+C3184,South,Consumer
+C3185,West,Consumer
+C3186,East,Consumer
+C3187,North,Consumer
+C3188,West,Consumer
+C3189,North,Consumer
+C3190,South ,Consumer
+C3191,North,Consumer
+C3192,North,Consumer
+C3193,South,Consumer
+C3194,North,Consumer
+C3195,North,Consumer
+C3196,South,Small Business
+C3197,North,Small Business
+C3198,North,Consumer
+C3199,West,Consumer
+C3200,North,Consumer
+C3201,East,Consumer
+C3202,East,Consumer
+C3203,North,Consumer
+C3204,EAST,Consumer
+C3205,West,Consumer
+C3206,West,Small Business
+C3207,South,Consumer
+C3208,South,Consumer
+C3209,North,Consumer
+C3210,South,Consumer
+C3211,West,Consumer
+C3212,East,Consumer
+C3213,East,Consumer
+C3214,East,Consumer
+C3215,North,Consumer
+C3216,West,Consumer
+C3217,East,Consumer
+C3218,North,Small Business
+C3219,West,Consumer
+C3220,North,Consumer
+C3221,East,Consumer
+C3222,South,Small Business
+C3223,South,Consumer
+C3224,West,Consumer
+C3225,South,Consumer
+C3226,South,Consumer
+C3227,West,Consumer
+C3228,North,Consumer
+C3229,South,Consumer
+C3230,South,Small Business
+C3231,South,Consumer
+C3232,North,Consumer
+C3233,North,Consumer
+C3234,South,Consumer
+C3235,East,Small Business
+C3236,South,Consumer
+C3237,North,Consumer
+C3238,East,Consumer
+C3239,East,Consumer
+C3240,West,Consumer
+C3241,South,Consumer
+C3242,South,Consumer
+C3243,North,Consumer
+C3244,North,Consumer
+C3245,West,Consumer
+C3246,North,Small Business
+C3247,West,Small Business
+C3248,South,Consumer
+C3249,North,Consumer
+C3250,North,Consumer
+C3251,South,Consumer
+C3252,South,Consumer
+C3253,East,Consumer
+C3254,South,Consumer
+C3255,West ,Consumer
+C3256,North,Consumer
+C3257,North,Small Business
+C3258,North,Consumer
+C3259,South,Consumer
+C3260,NORTH,Consumer
+C3261,North,Consumer
+C3262,west,Consumer
+C3263,North,Consumer
+C3264,South,Consumer
+C3265,South,Consumer
+C3266,North,Consumer
+C3267,North,Consumer
+C3268,East,Consumer
+C3269,North,Consumer
+C3270,North,Consumer
+C3271,East,Consumer
+C3272,West,Consumer
+C3273,East,Consumer
+C3274,South,Consumer
+C3275,South,Consumer
+C3276,South,Consumer
+C3277,South,Consumer
+C3278,North,Consumer
+C3279,West,Small Business
+C3280,North,Small Business
+C3281,West,Consumer
+C3282,East,Consumer
+C3283,West,Consumer
+C3284,West,Consumer
+C3285,North,Consumer
+C3286,East,Consumer
+C3287,South,Consumer
+C3288,South,Consumer
+C3289,North,Consumer
+C3290,South,Consumer
+C3291,East,Consumer
+C3292,South,Consumer
+C3293,East,Consumer
+C3294,North,Consumer
+C3295,West,Consumer
+C3296,South,Consumer
+C3297,North,Consumer
+C3298,West,Consumer
+C3299,East,Consumer
+C3300,North,Consumer
+C3301,West,Consumer
+C3302,North,Consumer
+C3303,South,Consumer
+C3304,South,Consumer
+C3305,South ,Small Business
+C3306,West,Consumer
+C3307,North,Small Business
+C3308,West,Consumer
+C3309,North,Consumer
+C3310,North,Consumer
+C3311,South,Consumer
+C3312,North ,Consumer
+C3313,South,Consumer
+C3314,North,Consumer
+C3315,North,Consumer
+C3316,East,Consumer
+C3317,North,Consumer
+C3318,East,Consumer
+C3319,East,Consumer
+C3320,South,Consumer
+C3321,South,Consumer
+C3322,East,Consumer
+C3323,SOUTH,Consumer
+C3324,West,Consumer
+C3325,North,Consumer
+C3326,North,Consumer
+C3327,North,Consumer
+C3328,West,Consumer
+C3329,North,Consumer
+C3330,South,Small Business
+C3331,South,Consumer
+C3332,South,Consumer
+C3333,West,Consumer
+C3334,North,Consumer
+C3335,South,Consumer
+C3336,North,Consumer
+C3337,North,Consumer
+C3338,South,Consumer
+C3339,South,Consumer
+C3340,South,Consumer
+C3341,South,Consumer
+C3342,West,Small Business
+C3343,East,Consumer
+C3344,East,Consumer
+C3345,South,Consumer
+C3346,South,Small Business
+C3347,West,Consumer
+C3348,South,Consumer
+C3349,South,Consumer
+C3350,South,Consumer
+C3351,South,Consumer
+C3352,East,Small Business
+C3353,South,Consumer
+C3354,East,Consumer
+C3355,West,Consumer
+C3356,South,Consumer
+C3357,West,Consumer
+C3358,East,Consumer
+C3359,West,Consumer
+C3360,South,Consumer
+C3361,North,Consumer
+C3362,West,Consumer
+C3363,East,Consumer
+C3364,West,Consumer
+C3365,North,Consumer
+C3366,East,Consumer
+C3367,East,Consumer
+C3368,West,Small Business
+C3369,South,Consumer
+C3370,North,Consumer
+C3371,North,Consumer
+C3372,North,Consumer
+C3373,North,Consumer
+C3374,East,Consumer
+C3374,East,Consumer
+C3375,South,Consumer
+C3376,South,Consumer
+C3377,West,Consumer
+C3378,North,Consumer
+C3379,North,Consumer
+C3380,East,Consumer
+C3381,North,Consumer
+C3382,West,Consumer
+C3383,East,Consumer
+C3384,East,Consumer
+C3385,East,Small Business
+C3386,South,Consumer
+C3387,West,Consumer
+C3388,West,Small Business
+C3389,South,Consumer
+C3390,South,Consumer
+C3391,South,Consumer
+C3392,South ,Consumer
+C3393,South,Consumer
+C3394,NORTH,Consumer
+C3395,East,Consumer
+C3396,North,Consumer
+C3397,West,Consumer
+C3398,South,Consumer
+C3399,North,Consumer
+C3400,East,Consumer
+C3401,North,Consumer
+C3402,South,Consumer
+C3403,East,Consumer
+C3404,North,Consumer
+C3405,South,Consumer
+C3406,SOUTH,Consumer
+C3407,South,Consumer
+C3408,South,Consumer
+C3409,West,Consumer
+C3410,North,Consumer
+C3411,South,Consumer
+C3412,West,Consumer
+C3413,South,Consumer
+C3414,North,Consumer
+C3415,East,Consumer
+C3416,East,Consumer
+C3417,North,Consumer
+C3418,North,Consumer
+C3419,North,Consumer
+C3420,North,Small Business
+C3421,West,Small Business
+C3422,EAST,Consumer
+C3423,North,Consumer
+C3424,South,Consumer
+C3425,North,Consumer
+C3426,South,Consumer
+C3427,South,Consumer
+C3428,East,Consumer
+C3429,East,Consumer
+C3430,West,Consumer
+C3431,West,Consumer
+C3432,South,Consumer
+C3433,North,Small Business
+C3434,West,Consumer
+C3435,East ,Consumer
+C3436,North,Small Business
+C3437,South,Consumer
+C3438,South,Consumer
+C3439,West,Consumer
+C3440,West,Consumer
+C3441,North,Consumer
+C3442,East,Consumer
+C3443,NORTH,Consumer
+C3444,North,Consumer
+C3445,North,Consumer
+C3446,South,Consumer
+C3447,North,Consumer
+C3448,West,Consumer
+C3449,North,Consumer
+C3450,East,Consumer
+C3451,North,Consumer
+C3452,West,Consumer
+C3453,East,Consumer
+C3454,North,Consumer
+C3455,East,Small Business
+C3456,South,Consumer
+C3457,East,Consumer
+C3458,North,Consumer
+C3459,East,Consumer
+C3460,East,Consumer
+C3461,East,Consumer
+C3462,South,Consumer
+C3463,North,Consumer
+C3464,South,Consumer
+C3465,South,Consumer
+C3466,South,Consumer
+C3467,South,Consumer
+C3468,East,Consumer
+C3469,South,Consumer
+C3470,South,Consumer
+C3471,West,Consumer
+C3472,West,Consumer
+C3473,East,Small Business
+C3474,South,Consumer
+C3475,South,Consumer
+C3476,North,Consumer
+C3477,West,Consumer
+C3478,South,Small Business
+C3479,East,Consumer
+C3480,South,Consumer
+C3481,North,Small Business
+C3482,West,Small Business
+C3483,West,Consumer
+C3484,East,Consumer
+C3485,South,Consumer
+C3486,South,Small Business
+C3487,North,Consumer
+C3488,East,Small Business
+C3489,South,Consumer
+C3490,South,Consumer
+C3491,East,Consumer
+C3492,East,Consumer
+C3493,West,Consumer
+C3494,North,Consumer
+C3495,West,Consumer
+C3496,West,Consumer
+C3497,North,Consumer
+C3498,West,Consumer
+C3499,South,Small Business
+C3500,East,Consumer
+C3501,North,Consumer
+C3502,South,Consumer
+C3503,East,Consumer
+C3504,North,Consumer
+C3505,East,Consumer
+C3506,North,Consumer
+C3507,North,Consumer
+C3508,North,Consumer
+C3509,South,Consumer
+C3510,East,Consumer
+C3511,North,Small Business
+C3512,South,Consumer
+C3513,South,Small Business
+C3514,West,Consumer
+C3515,South,Consumer
+C3516,West,Small Business
+C3517,South,Consumer
+C3518,East,Small Business
+C3519,South,Consumer
+C3520,East,Consumer
+C3521,North,Consumer
+C3522,South,Small Business
+C3523,North,Small Business
+C3524,East,Consumer
+C3525,South ,Consumer
+C3526,South,Consumer
+C3527,South,Consumer
+C3528,South,Consumer
+C3529,West,Consumer
+C3530,north,Consumer
+C3531,East,Consumer
+C3531,East,Consumer
+C3532,North,Consumer
+C3533,East,Small Business
+C3534,South,Consumer
+C3535,North,Small Business
+C3536,West,Consumer
+C3537,West,Consumer
+C3538,North,Small Business
+C3539,East,Small Business
+C3540,East,Consumer
+C3541,South,Consumer
+C3542,East,Consumer
+C3543,East,Consumer
+C3544,East,Consumer
+C3545,East,Consumer
+C3546,South,Consumer
+C3547,South,Consumer
+C3548,South,Consumer
+C3549,East,Consumer
+C3550,West,Consumer
+C3551,North,Consumer
+C3552,South,Consumer
+C3553,North,Consumer
+C3554,North,Consumer
+C3555,South,Consumer
+C3556,West,Consumer
+C3557,East,Consumer
+C3558,South,Consumer
+C3559,South,Consumer
+C3560,West,Consumer
+C3561,North,Consumer
+C3562,South,Consumer
+C3563,North,Small Business
+C3564,East,Consumer
+C3565,North,Consumer
+C3566,North,Consumer
+C3567,North,Consumer
+C3568,North,Consumer
+C3569,West,Consumer
+C3570,East,Consumer
+C3571,South,Consumer
+C3572,North,Consumer
+C3573,East,Consumer
+C3574,South,Consumer
+C3575,South,Consumer
+C3576,North,Consumer
+C3577,South,Consumer
+C3578,West,Consumer
+C3579,South,Consumer
+C3580,North,Consumer
+C3581,North,Consumer
+C3582,North,Consumer
+C3583,North,Consumer
+C3584,South,Consumer
+C3585,North,Consumer
+C3586,South,Small Business
+C3587,North,Consumer
+C3588,North,Small Business
+C3589,North,Small Business
+C3590,East,Consumer
+C3591,North,Consumer
+C3592,west,Consumer
+C3593,West,Consumer
+C3594,East,Consumer
+C3595,North,Consumer
+C3596,North,Small Business
+C3597,West,Consumer
+C3598,East,Consumer
+C3599,East,Consumer
+C3600,South,Small Business
+C3601,West,Consumer
+C3602,North,Consumer
+C3603,North,Consumer
+C3604,south,Small Business
+C3605,East,Consumer
+C3606,West,Consumer
+C3607,South,Consumer
+C3608,North,Consumer
+C3609,SOUTH,Small Business
+C3610,South,Consumer
+C3611,South,Consumer
+C3612,South,Consumer
+C3613,South,Consumer
+C3614,South,Consumer
+C3615,East,Consumer
+C3616,East,Consumer
+C3617,West,Consumer
+C3618,North,Small Business
+C3619,East,Consumer
+C3620,South,Consumer
+C3621,East,Consumer
+C3622,South,Small Business
+C3623,South,Consumer
+C3624,South,Small Business
+C3625,South,Consumer
+C3626,South,Small Business
+C3627,West,Consumer
+C3628,South,Small Business
+C3629,East,Consumer
+C3630,North,Consumer
+C3631,East,Consumer
+C3632,North,Consumer
+C3633,West,Small Business
+C3634,East,Consumer
+C3635,South,Consumer
+C3636,West,Consumer
+C3637,West,Small Business
+C3638,North,Consumer
+C3639,South,Consumer
+C3640,North,Consumer
+C3641,North,Consumer
+C3642,West,Consumer
+C3643,South,Consumer
+C3644,East,Consumer
+C3645,North,Consumer
+C3646,North,Consumer
+C3647,West,Consumer
+C3648,East,Consumer
+C3649,East,Consumer
+C3650,East,Consumer
+C3651,West,Consumer
+C3652,West,Consumer
+C3653,West,Small Business
+C3654,South,Consumer
+C3655,West,Consumer
+C3656,North,Consumer
+C3657,West,Consumer
+C3658,South,Consumer
+C3659,West,Consumer
+C3660,North,Consumer
+C3661,West,Consumer
+C3662,East,Small Business
+C3663,South,Consumer
+C3664,South,Small Business
+C3665,West,Consumer
+C3666,South,Consumer
+C3667,North,Consumer
+C3668,East,Small Business
+C3669,South,Consumer
+C3670,North,Small Business
+C3671,South,Consumer
+C3672,East,Consumer
+C3673,North,Consumer
+C3674,North,Consumer
+C3675,East,Consumer
+C3676,South,Consumer
+C3677,South,Consumer
+C3678,South,Consumer
+C3679,South,Consumer
+C3680,North,Small Business
+C3680,North,Small Business
+C3681,South,Consumer
+C3682,west,Consumer
+C3683,North,Consumer
+C3684,North,Consumer
+C3685,South,Consumer
+C3686,South,Consumer
+C3687,North,Consumer
+C3688,North,Consumer
+C3689,North,Small Business
+C3690,East,Consumer
+C3691,South,Consumer
+C3692,East,Consumer
+C3693,West,Consumer
+C3694,East,Consumer
+C3695,North,Consumer
+C3696,East,Consumer
+C3697,West,Consumer
+C3698,West,Consumer
+C3699,east,Consumer
+C3700,North,Consumer
+C3701,East,Consumer
+C3702,West,Consumer
+C3703,North,Consumer
+C3704,East,Consumer
+C3705,North,Consumer
+C3706,West,Small Business
+C3707,North,Consumer
+C3708,West,Consumer
+C3709,South,Consumer
+C3710,West,Consumer
+C3711,West,Consumer
+C3712,South,Consumer
+C3713,West,Consumer
+C3714,North,Consumer
+C3715,West,Consumer
+C3716,West,Consumer
+C3717,South,Consumer
+C3718,East,Consumer
+C3719,South,Consumer
+C3720,South,Consumer
+C3721,South,Consumer
+C3722,North,Consumer
+C3723,West,Consumer
+C3724,South,Consumer
+C3725,West,Consumer
+C3726,East,Consumer
+C3727,South,Consumer
+C3728,East,Consumer
+C3729,North,Consumer
+C3730,East,Consumer
+C3731,North,Consumer
+C3732,West,Consumer
+C3733,North,Consumer
+C3734,South,Small Business
+C3735,East,Consumer
+C3736,North,Small Business
+C3737,south,Consumer
+C3738,West,Consumer
+C3739,North,Small Business
+C3740,South,Small Business
+C3741,West,Consumer
+C3742,East,Consumer
+C3743,West,Consumer
+C3744,north,Small Business
+C3745,South,Small Business
+C3746,East,Consumer
+C3747,North,Consumer
+C3748,East,Consumer
+C3749,North,Small Business
+C3750,South,Consumer
+C3751,North,Consumer
+C3752,South,Small Business
+C3753,North,Consumer
+C3754,West,Consumer
+C3755,North,Consumer
+C3756,East,Consumer
+C3757,North,Consumer
+C3758,North,Consumer
+C3759,West,Small Business
+C3760,West,Consumer
+C3761,North,Consumer
+C3762,East,Consumer
+C3763,West,Consumer
+C3764,North,Consumer
+C3765,South,Consumer
+C3766,South,Consumer
+C3767,North,Consumer
+C3768,North,Consumer
+C3769,East,Consumer
+C3770,East,Consumer
+C3771,North,Consumer
+C3772,South,Consumer
+C3773,North,Consumer
+C3774,East,Consumer
+C3775,South,Consumer
+C3776,South,Consumer
+C3777,West,Consumer
+C3778,West,Consumer
+C3779,East,Consumer
+C3780,South,Consumer
+C3781,South,Consumer
+C3782,West,Consumer
+C3783,South,Consumer
+C3784,West,Consumer
+C3785,North,Small Business
+C3786,North,Consumer
+C3787,North,Consumer
+C3788,East,Consumer
+C3789,South,Consumer
+C3790,North,Consumer
+C3791,East,Consumer
+C3792,South,Consumer
+C3793,West,Consumer
+C3794,West,Consumer
+C3795,West,Consumer
+C3796,West,Small Business
+C3797,West,Consumer
+C3798,East,Small Business
+C3799,East,Consumer
+C3800,East,Consumer
+C3801,East,Consumer
+C3802,South,Small Business
+C3803,West,Consumer
+C3804,East,Consumer
+C3805,West,Consumer
+C3806,South,Consumer
+C3807,East,Consumer
+C3808,North,Consumer
+C3809,West,Consumer
+C3810,North,Small Business
+C3811,South,Consumer
+C3812,north,Consumer
+C3813,South,Consumer
+C3814,East,Consumer
+C3815,North,Consumer
+C3816,West,Consumer
+C3817,South,Consumer
+C3818,West,Consumer
+C3819,West,Consumer
+C3820,East,Consumer
+C3821,East,Consumer
+C3822,North,Consumer
+C3823,West,Small Business
+C3824,East,Small Business
+C3825,West,Consumer
+C3826,West,Small Business
+C3827,North,Consumer
+C3828,South,Consumer
+C3829,West,Consumer
+C3829,West,Consumer
+C3830,West,Small Business
+C3831,North,Consumer
+C3832,North,Consumer
+C3833,South,Small Business
+C3834,South,Consumer
+C3835,South,Consumer
+C3836,East,Consumer
+C3837,South,Consumer
+C3838,North,Consumer
+C3839,North,Consumer
+C3840,North,Consumer
+C3841,East,Consumer
+C3842,EAST,Small Business
+C3843,North,Consumer
+C3844,East,Consumer
+C3845,South,Consumer
+C3846,South,Consumer
+C3847,East,Consumer
+C3848,North,Consumer
+C3849,West,Consumer
+C3850,South,Consumer
+C3851,West,Small Business
+C3852,North,Consumer
+C3853,West,Consumer
+C3854,South,Consumer
+C3855,South,Consumer
+C3856,north,Small Business
+C3857,North,Consumer
+C3858,South,Consumer
+C3859,North,Consumer
+C3860,South,Consumer
+C3861,West,Consumer
+C3862,North,Consumer
+C3863,East,Small Business
+C3864,South ,Consumer
+C3865,East,Consumer
+C3866,North,Small Business
+C3867,East,Consumer
+C3868,East,Small Business
+C3869,North,Consumer
+C3870,West,Consumer
+C3871,EAST,Consumer
+C3872,West,Consumer
+C3873,West,Consumer
+C3874,South,Consumer
+C3875,West,Consumer
+C3876,West,Consumer
+C3877,South,Consumer
+C3878,West,Small Business
+C3879,West,Consumer
+C3880,North,Consumer
+C3881,West,Consumer
+C3882,west,Consumer
+C3883,East,Consumer
+C3884,North,Consumer
+C3885,North,Consumer
+C3886,South,Consumer
+C3887,South,Consumer
+C3888,North,Consumer
+C3889,West,Consumer
+C3890,East,Consumer
+C3891,North,Consumer
+C3892,East,Consumer
+C3893,East,Consumer
+C3894,South,Consumer
+C3895,South,Consumer
+C3896,East,Consumer
+C3897,SOUTH,Consumer
+C3898,East,Small Business
+C3899,East,Consumer
+C3900,East,Consumer
+C3901,North,Consumer
+C3902,South,Consumer
+C3903,East,Consumer
+C3904,South,Consumer
+C3905,South,Consumer
+C3906,North,Small Business
+C3907,West,Consumer
+C3908,South,Consumer
+C3909,south,Consumer
+C3910,West,Consumer
+C3911,South ,Consumer
+C3912,South,Consumer
+C3913,West,Small Business
+C3914,North,Consumer
+C3915,East,Consumer
+C3916,North,Consumer
+C3917,North,Consumer
+C3918,East,Consumer
+C3919,North,Consumer
+C3920,West,Consumer
+C3921,East,Small Business
+C3922,SOUTH,Consumer
+C3923,North,Consumer
+C3924,North,Consumer
+C3925,West,Consumer
+C3926,South,Consumer
+C3927,South,Consumer
+C3928,South,Consumer
+C3929,East,Consumer
+C3930,West,Small Business
+C3931,South,Consumer
+C3932,East,Consumer
+C3933,south,Small Business
+C3934,South,Consumer
+C3935,North,Small Business
+C3936,East,Consumer
+C3937,East,Consumer
+C3938,South,Consumer
+C3939,South,Consumer
+C3940,South,Consumer
+C3941,South,Consumer
+C3942,South,Consumer
+C3943,East,Consumer
+C3944,East,Consumer
+C3944,East,Consumer
+C3945,South,Consumer
+C3946,North,Consumer
+C3947,South,Consumer
+C3948,North,Consumer
+C3949,West,Consumer
+C3950,North,Consumer
+C3951,South,Consumer
+C3952,West,Consumer
+C3953,South,Consumer
+C3954,West,Consumer
+C3954,West,Consumer
+C3955,South,Consumer
+C3956,South,Consumer
+C3957,South,Consumer
+C3958,West,Consumer
+C3959,East,Consumer
+C3960,East,Consumer
+C3961,South,Consumer
+C3962,East,Consumer
+C3963,East,Consumer
+C3964,South,Consumer
+C3965,South,Consumer
+C3966,East,Consumer
+C3967,North ,Consumer
+C3968,East,Consumer
+C3969,South,Consumer
+C3970,North,Consumer
+C3971,South,Consumer
+C3972,South,Consumer
+C3973,South,Consumer
+C3974,South,Small Business
+C3975,East,Consumer
+C3976,South,Consumer
+C3977,West,Consumer
+C3978,West,Small Business
+C3979,East,Small Business
+C3980,North,Consumer
+C3981,East,Consumer
+C3982,East,Consumer
+C3983,East,Consumer
+C3984,South,Small Business
+C3985,East,Consumer
+C3986,North,Consumer
+C3987,North ,Consumer
+C3988,East,Consumer
+C3989,South,Consumer
+C3990,South,Consumer
+C3991,South,Consumer
+C3992,South,Consumer
+C3993,West,Consumer
+C3994,east,Consumer
+C3995,South,Consumer
+C3996,East,Consumer
+C3997,South,Consumer
+C3998,East,Small Business
+C3999,North,Consumer
+C4000,South,Consumer
+C4001,East,Small Business
+C4002,West,Consumer
+C4003,West,Consumer
+C4004,West,Consumer
+C4005,South,Consumer
+C4006,South,Consumer
+C4007,South,Consumer
+C4008,East,Consumer
+C4009,South,Consumer
+C4010,South,Consumer
+C4011,NORTH,Consumer
+C4012,North,Consumer
+C4013,South,Consumer
+C4014,West,Consumer
+C4015,West,Consumer
+C4016,North,Consumer
+C4017,North,Consumer
+C4018,West,Consumer
+C4019,South,Small Business
+C4020,North,Consumer
+C4021,West,Consumer
+C4022,South,Consumer
+C4023,East,Consumer
+C4024,South,Consumer
+C4025,East,Small Business
+C4026,South,Consumer
+C4027,North,Small Business
+C4028,East,Small Business
+C4029,East,Consumer
+C4030,North,Consumer
+C4031,East,Consumer
+C4032,South,Consumer
+C4033,North,Consumer
+C4034,South,Small Business
+C4035,WEST,Consumer
+C4036,East,Consumer
+C4037,South,Consumer
+C4038,East,Small Business
+C4039,West,Consumer
+C4040,East,Consumer
+C4041,South,Consumer
+C4042,South,Consumer
+C4043,East,Consumer
+C4044,South,Consumer
+C4045,North,Consumer
+C4046,South,Consumer
+C4047,North,Consumer
+C4048,West,Consumer
+C4049,North,Consumer
+C4050,West,Consumer
+C4051,West,Consumer
+C4052,South,Consumer
+C4053,South,Consumer
+C4054,north,Consumer
+C4055,West,Consumer
+C4056,South,Consumer
+C4057,West,Small Business
+C4058,South,Consumer
+C4059,North,Small Business
+C4060,West,Consumer
+C4061,South,Consumer
+C4062,North,Consumer
+C4063,East,Consumer
+C4064,North,Consumer
+C4065,East,Consumer
+C4066,West,Small Business
+C4067,South,Consumer
+C4068,East,Consumer
+C4069,North,Consumer
+C4070,east,Consumer
+C4071,North,Consumer
+C4072,North,Consumer
+C4073,North,Consumer
+C4074,South,Consumer
+C4075,East,Consumer
+C4076,East,Consumer
+C4077,South,Consumer
+C4078,East,Consumer
+C4079,East,Consumer
+C4080,West,Consumer
+C4081,West,Small Business
+C4082,South,Consumer
+C4083,South,Small Business
+C4084,South,Consumer
+C4085,west,Consumer
+C4086,North,Small Business
+C4087,East,Consumer
+C4088,South,Consumer
+C4089,North,Consumer
+C4090,South,Consumer
+C4091,North,Consumer
+C4092,South,Consumer
+C4093,East,Small Business
+C4094,West,Consumer
+C4095,North,Consumer
+C4096,East,Consumer
+C4097,East,Consumer
+C4098,SOUTH,Consumer
+C4099,North,Consumer
+C4100,East,Consumer
+C4101,East,Consumer
+C4102,West,Consumer
+C4103,South,Consumer
+C4104,East,Consumer
+C4105,North,Consumer
+C4106,North,Consumer
+C4107,East,Consumer
+C4108,North,Consumer
+C4109,South,Consumer
+C4110,West,Small Business
+C4111,South,Consumer
+C4112,South,Consumer
+C4113,West,Consumer
+C4114,East,Consumer
+C4115,West,Consumer
+C4116,West,Small Business
+C4117,East,Consumer
+C4118,West,Consumer
+C4119,South,Small Business
+C4120,East,Consumer
+C4121,East,Consumer
+C4122,East,Consumer
+C4123,north,Consumer
+C4124,South,Consumer
+C4125,North,Small Business
+C4126,West,Consumer
+C4127,East,Consumer
+C4128,North,Consumer
+C4129,South,Consumer
+C4130,West,Consumer
+C4131,South ,Consumer
+C4132,East,Consumer
+C4133,East,Consumer
+C4134,South,Small Business
+C4135,West,Consumer
+C4136,South,Consumer
+C4137,North,Small Business
+C4138,North,Consumer
+C4139,East,Consumer
+C4140,North,Consumer
+C4141,West,Consumer
+C4142,North,Consumer
+C4143,South,Consumer
+C4144,South,Consumer
+C4145,East,Consumer
+C4146,South,Consumer
+C4147,North,Consumer
+C4148,East ,Consumer
+C4149,North,Consumer
+C4150,North,Small Business
+C4151,West,Small Business
+C4152,South,Consumer
+C4153,East,Consumer
+C4154,South,Consumer
+C4155,East,Consumer
+C4156,North,Consumer
+C4157,South,Consumer
+C4158,North,Consumer
+C4159,West,Consumer
+C4160,South,Consumer
+C4161,North,Small Business
+C4162,North,Consumer
+C4163,East,Consumer
+C4164,South,Consumer
+C4165,South,Consumer
+C4166,East,Consumer
+C4167,South,Consumer
+C4168,North,Consumer
+C4169,South,Consumer
+C4170,South,Consumer
+C4171,West,Consumer
+C4172,West,Consumer
+C4173,East,Consumer
+C4174,West,Consumer
+C4175,West,Consumer
+C4176,East,Consumer
+C4177,North,Small Business
+C4178,South,Consumer
+C4179,North,Consumer
+C4180,North,Consumer
+C4181,South,Consumer
+C4182,SOUTH,Consumer
+C4183,South,Consumer
+C4184,North,Consumer
+C4185,East,Consumer
+C4186,North,Consumer
+C4187,North,Consumer
+C4188,South,Consumer
+C4189,North,Small Business
+C4190,West,Consumer
+C4191,North,Consumer
+C4192,South,Consumer
+C4193,West,Consumer
+C4194,North,Consumer
+C4195,East,Consumer
+C4196,East ,Consumer
+C4197,East,Consumer
+C4198,South,Small Business
+C4199,South,Consumer
+C4200,South,Consumer
+GUEST,Unknown,Guest

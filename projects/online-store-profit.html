@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Why did profit go down? | Niloo Khodadadi</title>
-  <meta name="description" content="A Power BI case study in progress: an online store whose sales grew while its profit fell.">
+  <meta name="description" content="A Power BI case study: an online store sold 22% more and earned 20% less. Where the profit went and what to change first.">
   <meta property="og:title" content="Why did profit go down? | Niloo Khodadadi">
-  <meta property="og:description" content="A Power BI case study in progress: an online store whose sales grew while its profit fell.">
+  <meta property="og:description" content="A Power BI case study: an online store sold 22% more and earned 20% less. Where the profit went and what to change first.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nilookhodadadi.github.io/projects/online-store-profit.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -26,47 +26,124 @@
     </header>
 
     <section class="case-head wrap">
-      <p class="status">In progress. The dashboard and findings will be added when they are finished.</p>
+      <p class="status">Power BI case study</p>
       <h1>Sales went up. Why did profit go down?</h1>
-      <p>A Power BI case study about an online homeware store that is selling more and earning less.</p>
+      <p>An online homeware store sold 22% more and earned 20% less. I looked for where the profit went and what to change first.</p>
     </section>
   </div>
 
   <main id="main">
     <div class="wrap">
       <section class="case-section">
+        <h2>In short</h2>
+        <div>
+          <p>In 2025 the store sold 22% more than in 2024 and made 20% less profit. Deeper discounts took the most profit, followed by product cost, shipping and returns.</p>
+          <p>I recommend three changes, starting with a one-month test of a 15% discount cap on Marketplace. The estimate is about $12.9K more profit a year, even if 30% of the affected sales are lost.</p>
+        </div>
+      </section>
+
+      <section class="case-section">
         <h2>The problem</h2>
         <div>
-          <p>The store’s sales grew compared with last year, but its profit fell. The managers can see both numbers and need to know what connects them before they decide what to change.</p>
+          <p>The managers of an online homeware store could see that sales were growing and profit was falling. They needed to know what connected the two, and what to change first.</p>
         </div>
       </section>
 
       <section class="case-section">
         <h2>Questions</h2>
-        <ol>
-          <li>When did profit start to fall behind last year?</li>
-          <li>How much of the change comes from discounts, product costs, shipping and returns?</li>
-          <li>Which products and orders lose money?</li>
-          <li>What should the store change first, and how much profit could that recover?</li>
-        </ol>
-      </section>
-
-      <section class="case-section">
-        <h2>The data</h2>
         <div>
-          <p>The company is fictional and the data is synthetic. It was generated for this project with the kinds of errors found in real exports, so that cleaning it is part of the work.</p>
+          <ol>
+            <li>When did profit fall below last year?</li>
+            <li>How much did discounts, product cost, shipping and returns each take?</li>
+            <li>Where is each problem concentrated?</li>
+            <li>What should the store change first, and what is it worth?</li>
+          </ol>
         </div>
       </section>
 
       <section class="case-section">
-        <h2>Approach</h2>
-        <ol>
-          <li>Check and clean the raw files in Power Query.</li>
-          <li>Build a data model that connects orders, products and costs.</li>
-          <li>Write the profit measures in DAX and check them against control totals.</li>
-          <li>Design the dashboard around the questions above.</li>
-          <li>Turn the findings into a recommendation with an estimated effect on profit.</li>
-        </ol>
+        <h2>Data and cleaning</h2>
+        <div>
+          <p>The company is fictional and the data is synthetic. It was generated for this project, with the profit problem and the data errors built in on purpose.</p>
+          <p>There are seven CSV files covering 2024 and 2025. The two sales files hold 20,524 rows, and 20,290 remain after cleaning in Power Query. The main fixes were:</p>
+          <ul>
+            <li>Removed 222 duplicate rows and 12 test rows.</li>
+            <li>Read the dates and discounts correctly, because the two sales files used different formats.</li>
+            <li>Corrected different spellings of the same channel, such as “Web site” and “website”.</li>
+            <li>Kept 261 order lines with no customer ID and labelled them as guest orders.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>What happened</h2>
+        <div>
+          <p>Profit was $187K in 2025, down from $235K. It was below the year before in every month from April. At the 2024 margin, the extra sales would have added $65K. Discounts took back $46K, product cost $29K, shipping $24K and returns $13K.</p>
+          <figure>
+            <a href="../assets/online-store/1-overview.png"><img src="../assets/online-store/1-overview.png" width="1998" height="1123" loading="lazy" alt="Power BI overview page. Net sales are $1,066K, up 22.3%. Profit is $187K, down 20.3%. A line chart compares monthly profit with last year and a waterfall chart shows what changed profit."></a>
+            <figcaption>Overview page. Select an image to see it full size.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>Where profit was lost</h2>
+        <div>
+          <ul>
+            <li><strong>Discounts:</strong> the discount rate on Marketplace rose from 4.8% to 15.2%, while the website and mobile app hardly changed. Items sold at 25% off or more lost money.</li>
+            <li><strong>Lighting returns:</strong> the return rate rose from 4.6% to 15.0%. About two thirds of the 2025 lighting returns were items that arrived damaged.</li>
+            <li><strong>Furniture shipping:</strong> shipping cost rose from 12.5% to 16.8% of furniture sales, the highest share of any category.</li>
+          </ul>
+          <figure>
+            <a href="../assets/online-store/2-causes.png"><img src="../assets/online-store/2-causes.png" width="1998" height="1123" loading="lazy" alt="Power BI causes page with four bar charts: discount rate by channel, profit margin by discount level, return rate by category, and shipping cost as a share of sales by category."></a>
+            <figcaption>Causes page.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>Recommendation</h2>
+        <div>
+          <ol>
+            <li><strong>Test a 15% discount cap on Marketplace for one month.</strong> It is worth about $12.9K a year if 30% of the affected sales are lost.</li>
+            <li><strong>Fix damaged lighting before the next supplier order.</strong> It is worth about $18.7K a year if return cost goes back to its 2024 share of lighting sales.</li>
+            <li><strong>Get new carrier quotes for furniture.</strong> A 10% lower rate is worth about $7.5K a year.</li>
+          </ol>
+          <p>The sliders on this page let a manager change the cap and the share of sales lost. With a 15% cap, the store gains until about 95% of those sales are lost.</p>
+          <figure>
+            <a href="../assets/online-store/3-actions.png"><img src="../assets/online-store/3-actions.png" width="1998" height="1123" loading="lazy" alt="Power BI actions page with sliders for the discount cap and the share of sales lost, a line chart of extra profit, and three recommended actions."></a>
+            <figcaption>Actions page, with the discount cap simulator.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>Checking the numbers</h2>
+        <div>
+          <p>I compared the cleaned sales with the finance team’s monthly totals. They match in 23 of 24 months. In August 2025 the ledger is $900 lower, and two of its digits look swapped. I left the difference visible instead of adjusting the data.</p>
+          <figure>
+            <a href="../assets/online-store/4-data-check.png"><img src="../assets/online-store/4-data-check.png" width="1998" height="1123" loading="lazy" alt="Power BI data check page. A table compares net sales with finance net sales for 24 months, and August 2025 is highlighted with a difference of $900."></a>
+            <figcaption>Data check page.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>Limits</h2>
+        <div>
+          <p>Profit here is sales minus product, shipping and return costs. Salaries, rent, marketing and marketplace fees are not in the data. The value of each action is an estimate, which is why the first step is a test.</p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2>Download</h2>
+        <div>
+          <ul>
+            <li><a href="../online-store-profit/online-store-profit.pbix" download>Power BI file</a> (PBIX, 0.5 MB, opens in Power BI Desktop)</li>
+            <li><a href="../online-store-profit/online-store-profit.pdf">Dashboard as a PDF</a> (0.6 MB)</li>
+            <li><a href="https://github.com/nilookhodadadi/nilookhodadadi.github.io/tree/main/online-store-profit">Raw data and notes on GitHub</a></li>
+          </ul>
+        </div>
       </section>
     </div>
 
@@ -79,7 +156,7 @@
   </main>
 
   <footer class="site-footer wrap">
-    <p>Built with HTML and CSS, with help from Claude, an AI assistant. <a href="https://github.com/nilookhodadadi/nilookhodadadi.github.io">See the code on GitHub</a>.</p>
+    <p>Built with HTML and CSS, with help from Claude, an AI assistant. Claude also generated the data and guided me while I built the dashboard. <a href="https://github.com/nilookhodadadi/nilookhodadadi.github.io">See the code on GitHub</a>.</p>
   </footer>
 </body>
 </html>
