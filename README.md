@@ -9,8 +9,7 @@ Power BI case studies that go from a business problem and messy data to a dashbo
 | Project | Question | Status |
 | --- | --- | --- |
 | Online store profit | Sales went up. Why did profit go down? | [Completed](https://nilookhodadadi.github.io/projects/online-store-profit.html) |
-| Subscription churn | Which subscribers are leaving, and who is next? | Planned |
-| Data quality and operations reporting | Can the operations team trust its weekly report? | Planned |
+| Data quality and operations reporting | Can the operations team trust its weekly report? | In progress |
 
 Synthetic data is labelled as synthetic on each project page.
 
