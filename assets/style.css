@@ -126,7 +126,10 @@ a:hover { text-decoration-thickness: 3px; }
 .case-section p + p { margin-top: 1rem; }
 .case-section ol, .case-section ul { padding-left: 1.3rem; }
 .case-section li + li { margin-top: 0.45rem; }
-.case-section figure { margin: 0; }
+.case-section p + ul, .case-section p + ol { margin-top: 1rem; }
+.case-section ol + p, .case-section ul + p { margin-top: 1rem; }
+.case-section figure { margin: 1.75rem 0 0; }
+.case-section div a { color: var(--link); }
 .case-section figure + figure { margin-top: 2rem; }
 .case-section img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 .case-section figcaption { margin-top: 0.6rem; color: var(--muted); }
